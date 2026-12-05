@@ -1,0 +1,5 @@
+From this folder run python3 -m http.server 8000. Open its home page in a browser.
+Set out a Survey track or one of the Lane change tracks. Choose an entry end and move one actual station at a time.
+The survey PNG shows the physical track. The run PNG and the station CSV show the journey actually made since setting out.
+Save run writes the current settings and progress. Open run restores them so you can continue at the next station.
+Run node --test for the core checks.

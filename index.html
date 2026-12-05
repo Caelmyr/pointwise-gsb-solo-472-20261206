@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easement Yard</title><link rel="stylesheet" href="style.css"><script src="src/app.mjs" type="module"></script>
+</head>
+<body>
+<main>
+<header><h1>Easement Yard</h1><div class="bar"><button id="save">Save run</button><label for="open" class="file">Open run<input type="file" id="open" accept="application/json,.json"></label></div></header>
+<div class="yard">
+<section class="board" aria-labelledby="plan-title">
+<div class="bar heading"><h2 id="plan-title">Track plan</h2><label for="view" class="visually-hidden">Track view</label><select id="view"><option value="run">Actual run</option><option value="survey">Survey plate</option></select></div>
+<canvas id="plot" width="580" height="242" aria-label="Survey track with station marks and actual vehicle bearing"></canvas>
+<div class="bar legend"><span><i></i> Track</span><span><i></i> Travelled</span><span><i></i> Lane gate</span></div>
+<div class="metrics"><div><span>Survey length</span><strong id="length"></strong></div><div><span>Outlet offset</span><strong id="offset"></strong></div><div><span>Peak curvature rate</span><strong id="peak"></strong></div></div>
+</section>
+<section class="bench" aria-labelledby="setup-title">
+<h2 id="setup-title">Set out</h2>
+<div class="fields">
+<label>Track <select id="track"><option value="survey">Survey</option><option value="lane">Lane change</option></select></label>
+<label>Entry end <select id="entry"><option value="west">West</option><option value="east">East</option></select></label>
+<label>Segment length <select id="segment"></select></label>
+<label>Peak curvature <select id="bend"></select></label>
+</div>
+<div class="bar operations"><button id="set">Set out</button><button id="step" class="primary">Move one station</button></div>
+<div class="bar readings"><h2>Current station</h2><output id="gate"></output></div>
+<dl><dt>Station</dt><dd id="station"></dd><dt>Travelled arc</dt><dd id="arc"></dd><dt>World x, y</dt><dd id="position"></dd><dt>Heading (rad)</dt><dd id="heading"></dd><dt>Signed curvature</dt><dd id="curvature"></dd></dl>
+</section>
+</div>
+<footer class="bar"><button id="survey-png">Survey PNG</button><button id="run-png">Run PNG</button><button id="csv">Station CSV</button><p id="status" role="status"></p></footer>
+<canvas id="export" width="580" height="242" hidden></canvas>
+</main>
+</body>
+</html>
