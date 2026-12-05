@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>换线试车单 · Easement Yard（gsb_solo_472_1）</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>换线试车单</h1>
+  <nav class="navlinks" aria-label="Pages">
+    <a href="index.html">原工作台</a>
+    <a href="sheet.html" aria-current="page">换线试车单</a>
+    <a href="receiver.html">接收速度卡</a>
+  </nav>
+</header>
+
+<section class="cardblock">
+  <div class="pillrow">
+    <span class="tag ok">Survey 西/东各实走一站：方向已核</span>
+    <span class="tag ok">选定路线 2/0.19 已原台实走四段完工</span>
+    <span class="tag ok">速度卡一 a=0：接收</span>
+    <span class="tag no">速度卡二 a=+.08：退件</span>
+    <span class="tag ok">换空读数：待补</span>
+  </div>
+  <p class="muted" style="margin-top:10px">工单：Easement Yard 旧测图两头走核方向 + 西端入口换线（东端回进场方向）+ 接收站独立速度卡。出单日期 2026-12-05；分支 `gsb_solo_472_1`。所有数值由原台同一套真积分模块 <code>src/geometry.mjs</code>（4 节点 Gauss–Legendre）计算，实走件由无头 Chromium 操作原网页按钮下载，脚本见 <code>tools/drive_app.py</code>。</p>
+  <div class="callout good"><strong>采用决定：</strong>两个需求各给一个选择——<strong>少占弧长选「段长 2 / 峰曲率 .19」（弧长 8，横移 1.496359810，max|κ′|=.095）</strong>，本单即按此档回原控件实走并完工（也是接收速度卡指定的“各段 2、峰曲率 .19 真完成件”）；<strong>少要转向变化选「段长 4 / 峰曲率 .05」（max|κ′|=.0125，弧长 16，横移 1.593077811）</strong>，留存为另一用得上的选择。可行档中 2/.20 被 2/.19 两项压住，不推荐；3/.09 为 Pareto 中间档（弧长 12、率 .03、横移 1.607244538）。</div>
+</section>
+
+<section class="cardblock" id="survey">
+  <h2>一、旧测图两头走：两张 Survey PNG 与真走 CSV 核方向</h2>
+  <p class="muted">旧测图纸面从两头看一模一样：本次分别从西、东在原工作台各实走一站后导出的两张 Survey PNG 字节相同（md5 均为 <code>2ab9459dc707237417fb5baf0d6f4462</code> / <code>2ab9459dc707237417fb5baf0d6f4462</code>）。方向只能用真走 CSV 的实站位置、朝向、曲率按原台积分重算，不能信文件名或 entry 列。</p>
+  <div class="figrow">
+    <figure><img class="survey-fig" src="handover/survey/survey-west-station1.png" alt="West entry Survey PNG">
+      <figcaption><strong>西端出</strong>：Survey + West，Move 一站后导出。首实站 station 1：曲率 <strong>+0.180000000</strong>，heading +0.180000，位置 (1.993529713, 0.119722572)。<br><a href="handover/survey/survey-west-station1.png">PNG</a> · <a href="handover/survey/survey-west-station1.csv">CSV</a> · <a href="handover/survey/survey-west-station1-screen.png">操作画面</a></figcaption></figure>
+    <figure><img class="survey-fig" src="handover/survey/survey-east-station1.png" alt="East entry Survey PNG">
+      <figcaption><strong>东端出</strong>：Survey + East，Move 一站后导出。首实站 station 1：曲率 <strong>−0.080000000</strong>，heading −2.601593，位置 (5.671677916, 1.646289558)。<br><a href="handover/survey/survey-east-station1.png">PNG</a> · <a href="handover/survey/survey-east-station1.csv">CSV</a> · <a href="handover/survey/survey-east-station1-screen.png">操作画面</a></figcaption></figure>
+  </div>
+  <h3>两件原件的几何核验结论</h3>
+  <div class="sheet-grid">
+    <div><p><span class="tag ok">西原件：方向核验通过·行程未完</span></p><table class="data"><thead><tr><th>station</th><th>s</th><th>x</th><th>y</th><th>heading</th><th>curvature</th></tr></thead><tbody>
+  <tr><td>0</td><td>0.000</td><td>0.000000</td><td>0.000000</td><td>0.000000</td><td>0.000000</td></tr>
+<tr><td>1</td><td>2.000</td><td>1.993530</td><td>0.119723</td><td>0.180000</td><td>0.180000</td></tr>
+  </tbody></table><p class="muted">核出方向 <strong>west</strong>；只到第 1 个实站（共 4 段，未完；已走 1/4 段）。</p></div>
+    <div><p><span class="tag ok">东原件：方向核验通过·行程未完</span></p><table class="data"><thead><tr><th>station</th><th>s</th><th>x</th><th>y</th><th>heading</th><th>curvature</th></tr></thead><tbody>
+  <tr><td>0</td><td>0.000</td><td>7.329368</td><td>2.764229</td><td>-2.521593</td><td>0.000000</td></tr>
+<tr><td>1</td><td>2.000</td><td>5.671678</td><td>1.646290</td><td>-2.601593</td><td>-0.080000</td></tr>
+  </tbody></table><p class="muted">核出方向 <strong>east</strong>；只到第 1 个实站（共 4 段，未完；已走 1/4 段）。</p></div>
+  </div>
+  <div class="callout">只到第一个实站（CSV 仅 station 0 与 station 1 两行）也能区分方向：西出首站曲率 +.18、东出首站 −.08；同时进度明确为 <strong>1/4 段未完</strong>，不存在“已签成件”。</div>
+  <h3>把相反方向的表、改过朝向的表实际拿来核（退件明细）</h3>
+  <p class="muted">反例 A 是真西走 CSV 仅把 entry 改成 east（<a href="handover/verify/counterfeit-opposite-entry.csv">counterfeit-opposite-entry.csv</a>）；反例 B 是把西走 station 1 的 heading 由 +.18 改成 −.18（<a href="handover/verify/counterfeit-heading-tampered.csv">counterfeit-heading-tampered.csv</a>）。核验器均退件，并逐站逐项给出不符：</p>
+  <h3 style="color:#8a3417">反例 A · 相反方向表 → 退件</h3>
+  <table class="data"><thead><tr><th>站</th><th>项</th><th>表内记录</th><th>原台重算</th><th>差</th><th>说明</th></tr></thead><tbody>
+  <tr><td>1</td><td>curvature</td><td>0.180000</td><td>-0.080000</td><td>0.260000</td><td style="text-align:left">表内 entry=east，但实站几何匹配的是 west 端</td></tr>
+<tr><td>1</td><td>heading</td><td>0.180000</td><td>-2.601593</td><td>2.781593</td><td style="text-align:left">表内 entry=east，但实站几何匹配的是 west 端</td></tr>
+<tr><td>1</td><td>x</td><td>1.993530</td><td>5.671678</td><td>-3.678148</td><td style="text-align:left">表内 entry=east，但实站几何匹配的是 west 端</td></tr>
+<tr><td>1</td><td>y</td><td>0.119723</td><td>1.646290</td><td>-1.526567</td><td style="text-align:left">表内 entry=east，但实站几何匹配的是 west 端</td></tr>
+<tr><td>0</td><td>x</td><td>0.000000</td><td>7.329368</td><td>-7.329368</td><td style="text-align:left"></td></tr>
+<tr><td>0</td><td>y</td><td>0.000000</td><td>2.764229</td><td>-2.764229</td><td style="text-align:left"></td></tr>
+<tr><td>0</td><td>heading</td><td>0.000000</td><td>-2.521593</td><td>2.521593</td><td style="text-align:left"></td></tr>
+<tr><td>0</td><td>outgoing_slope</td><td>0.090000</td><td>-0.040000</td><td>0.130000</td><td style="text-align:left"></td></tr>
+<tr><td>1</td><td>incoming_slope</td><td>0.090000</td><td>-0.040000</td><td>0.130000</td><td style="text-align:left"></td></tr>
+<tr><td>1</td><td>outgoing_slope</td><td>-0.065000</td><td>0.015000</td><td>-0.080000</td><td style="text-align:left"></td></tr>
+  </tbody></table>
+  <h3 style="color:#8a3417">反例 B · 改过朝向的表 → 退件</h3>
+  <table class="data"><thead><tr><th>站</th><th>项</th><th>表内记录</th><th>原台重算</th><th>差</th><th>说明</th></tr></thead><tbody>
+  <tr><td>1</td><td>heading</td><td>-0.180000</td><td>0.180000</td><td>-0.360000</td><td style="text-align:left"></td></tr>
+  </tbody></table>
+  <p class="muted">完整报告：<a href="handover/verify/handover-verification.md">handover-verification.md</a> ｜ <a href="handover/verify/verification-report.json">verification-report.json</a>（可 <code>node tools/verify-tables.mjs</code> 复跑，含 16 条断言）。旧测图原件按原样存于 <code>handover/survey/</code>，未改动。</p>
+</section>
+
+<section class="cardblock" id="route">
+  <h2>二、换线路线：原台 21 档真实积分比较与两个选择</h2>
+  <p class="muted">工班固定西端入口（end=west）；东端出轨 heading 回 0；出口横移 y ∈ [1.45, 1.62]（含边界）；全程 |heading| ≤ .42；每实际弧距曲率变化率 max|κ′| ≤ .10。只用原台段长 {2,3,4} 与曲率档 {.05,.08,.09,.18,.19,.20,.21}，每路四段、曲率标 [0,p,0,−p,0] 线性，沿真弧积分（与网页同一模块；浏览器逐档面板读数见 <a href="handover/route/live-panel-metrics.json">live-panel-metrics.json</a>）。</p>
+  <table class="data"><thead><tr><th>段长</th><th>峰曲率</th><th>弧长</th><th>出口横移 y</th><th>最大航向</th><th>max|κ′|</th><th>横移闸</th><th>航向闸</th><th>变化率闸</th><th>可装</th><th>不符原因</th></tr></thead><tbody><tr>
+  <td>2</td><td>0.05</td><td>8</td><td>0.399567</td><td>0.100000</td><td>0.025000</td>
+  <td>✗</td><td>✓</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 0.39957 不在 [1.45,1.62]</td></tr>
+<tr>
+  <td>2</td><td>0.08</td><td>8</td><td>0.638227</td><td>0.160000</td><td>0.040000</td>
+  <td>✗</td><td>✓</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 0.63823 不在 [1.45,1.62]</td></tr>
+<tr>
+  <td>2</td><td>0.09</td><td>8</td><td>0.717476</td><td>0.180000</td><td>0.045000</td>
+  <td>✗</td><td>✓</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 0.71748 不在 [1.45,1.62]</td></tr>
+<tr>
+  <td>2</td><td>0.18</td><td>8</td><td>1.419887</td><td>0.360000</td><td>0.090000</td>
+  <td>✗</td><td>✓</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 1.41989 不在 [1.45,1.62]</td></tr>
+<tr>
+  <td>2</td><td>0.19</td><td>8</td><td>1.496360</td><td>0.380000</td><td>0.095000</td>
+  <td>✓</td><td>✓</td><td>✓</td>
+  <td><span class="tag ok">可装</span></td><td style="text-align:left">—</td></tr>
+<tr>
+  <td>2</td><td>0.2</td><td>8</td><td>1.572445</td><td>0.400000</td><td>0.100000</td>
+  <td>✓</td><td>✓</td><td>✓</td>
+  <td><span class="tag ok">可装</span></td><td style="text-align:left">—</td></tr>
+<tr>
+  <td>2</td><td>0.21</td><td>8</td><td>1.648122</td><td>0.420000</td><td>0.105000</td>
+  <td>✗</td><td>✓</td><td>✗</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 1.64812 不在 [1.45,1.62]；最大曲率变化率 0.10500 &gt; .10</td></tr>
+<tr>
+  <td>3</td><td>0.05</td><td>12</td><td>0.897808</td><td>0.150000</td><td>0.016667</td>
+  <td>✗</td><td>✓</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 0.89781 不在 [1.45,1.62]</td></tr>
+<tr>
+  <td>3</td><td>0.08</td><td>12</td><td>1.431035</td><td>0.240000</td><td>0.026667</td>
+  <td>✗</td><td>✓</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 1.43104 不在 [1.45,1.62]</td></tr>
+<tr>
+  <td>3</td><td>0.09</td><td>12</td><td>1.607244</td><td>0.270000</td><td>0.030000</td>
+  <td>✓</td><td>✓</td><td>✓</td>
+  <td><span class="tag ok">可装</span></td><td style="text-align:left">—</td></tr>
+<tr>
+  <td>3</td><td>0.18</td><td>12</td><td>3.138842</td><td>0.540000</td><td>0.060000</td>
+  <td>✗</td><td>✗</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 3.13884 不在 [1.45,1.62]；全程最大航向 0.54000 &gt; .42</td></tr>
+<tr>
+  <td>3</td><td>0.19</td><td>12</td><td>3.301187</td><td>0.570000</td><td>0.063333</td>
+  <td>✗</td><td>✗</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 3.30119 不在 [1.45,1.62]；全程最大航向 0.57000 &gt; .42</td></tr>
+<tr>
+  <td>3</td><td>0.2</td><td>12</td><td>3.461618</td><td>0.600000</td><td>0.066667</td>
+  <td>✗</td><td>✗</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 3.46162 不在 [1.45,1.62]；全程最大航向 0.60000 &gt; .42</td></tr>
+<tr>
+  <td>3</td><td>0.21</td><td>12</td><td>3.620043</td><td>0.630000</td><td>0.070000</td>
+  <td>✗</td><td>✗</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 3.62004 不在 [1.45,1.62]；全程最大航向 0.63000 &gt; .42</td></tr>
+<tr>
+  <td>4</td><td>0.05</td><td>16</td><td>1.593078</td><td>0.200000</td><td>0.012500</td>
+  <td>✓</td><td>✓</td><td>✓</td>
+  <td><span class="tag ok">可装</span></td><td style="text-align:left">—</td></tr>
+<tr>
+  <td>4</td><td>0.08</td><td>16</td><td>2.531718</td><td>0.320000</td><td>0.020000</td>
+  <td>✗</td><td>✓</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 2.53172 不在 [1.45,1.62]</td></tr>
+<tr>
+  <td>4</td><td>0.09</td><td>16</td><td>2.839775</td><td>0.360000</td><td>0.022500</td>
+  <td>✗</td><td>✓</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 2.83977 不在 [1.45,1.62]</td></tr>
+<tr>
+  <td>4</td><td>0.18</td><td>16</td><td>5.443191</td><td>0.720000</td><td>0.045000</td>
+  <td>✗</td><td>✗</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 5.44319 不在 [1.45,1.62]；全程最大航向 0.72000 &gt; .42</td></tr>
+<tr>
+  <td>4</td><td>0.19</td><td>16</td><td>5.708288</td><td>0.760000</td><td>0.047500</td>
+  <td>✗</td><td>✗</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 5.70829 不在 [1.45,1.62]；全程最大航向 0.76000 &gt; .42</td></tr>
+<tr>
+  <td>4</td><td>0.2</td><td>16</td><td>5.967539</td><td>0.800000</td><td>0.050000</td>
+  <td>✗</td><td>✗</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 5.96754 不在 [1.45,1.62]；全程最大航向 0.80000 &gt; .42</td></tr>
+<tr>
+  <td>4</td><td>0.21</td><td>16</td><td>6.220691</td><td>0.840000</td><td>0.052500</td>
+  <td>✗</td><td>✗</td><td>✓</td>
+  <td><span class="tag no">不可装</span></td><td style="text-align:left">出口横移 6.22069 不在 [1.45,1.62]；全程最大航向 0.84000 &gt; .42</td></tr></tbody></table>
+  <h3>可实际装的路与 Pareto 取舍（轴：弧长 ↓、max|κ′| ↓）</h3>
+  <table class="data"><thead><tr><th>路线</th><th>弧长</th><th>出口横移</th><th>最大航向</th><th>max|κ′|</th><th>被谁压住</th><th>结论</th></tr></thead><tbody><tr>
+  <td>2/0.19</td><td>8</td><td>1.496360</td><td>0.380000</td><td>0.095000</td>
+  <td>—</td>
+  <td><span class="tag ok">Pareto 前沿</span></td></tr>
+<tr>
+  <td>2/0.2</td><td>8</td><td>1.572445</td><td>0.400000</td><td>0.100000</td>
+  <td>2/0.19</td>
+  <td><span class="tag no">被压住·不推荐</span></td></tr>
+<tr>
+  <td>3/0.09</td><td>12</td><td>1.607244</td><td>0.270000</td><td>0.030000</td>
+  <td>—</td>
+  <td><span class="tag ok">Pareto 前沿</span></td></tr>
+<tr>
+  <td>4/0.05</td><td>16</td><td>1.593078</td><td>0.200000</td><td>0.012500</td>
+  <td>—</td>
+  <td><span class="tag ok">Pareto 前沿</span></td></tr></tbody></table>
+  <div class="sheet-grid" style="margin-top:12px">
+    <div class="callout good"><strong>需求一 · 少占弧长：2 段长 / 峰曲率 0.19</strong><br>
+      弧长 <strong>8</strong>（最短）；实际出口横移 <strong>1.496360</strong>（闸内）；全程最大曲率变化率 <strong>0.095000</strong>（≤.10）；最大航向 0.380000（≤.42）；东端 heading 回零。<br><em>本单采用此档回原控件实走。</em></div>
+    <div class="callout good"><strong>需求二 · 少要转向变化：4 段长 / 峰曲率 0.05</strong><br>
+      全程最大曲率变化率 <strong>0.012500</strong>（全场最低，远低于 .10）；弧长 <strong>16</strong>；实际出口横移 <strong>1.593078</strong>（闸内）；最大航向 0.200000。</div>
+  </div>
+  <p class="muted">2/.20 虽在闸内（横移 1.572445、率恰 .10、航向恰 .40），但与 2/.19 同弧长而变化率更高，两项被压住，按要求不推荐。完整表：<a href="handover/route/route-comparison.md">route-comparison.md</a> ｜ <a href="handover/route/route-comparison.json">route-comparison.json</a>。</p>
+</section>
+
+<section class="cardblock" id="walk">
+  <h2>三、采用档回原控件实走：两段另存 → 重开续走第三、四站</h2>
+  <p class="muted">在原网页选 Track=Lane、Entry=West、Segment length=2、Peak curvature=.19，Set out 后 Move one station 两次到 station 2（已走两段，s=4，位于中点航向 .38），此时 <strong>Save run 另存</strong>为中途档（文件内 moves 恰为 2）：</p>
+  <pre class="muted" style="background:#f1f0e4;border:1px solid var(--line);border-radius:8px;padding:10px;overflow:auto">{
+  &quot;schema&quot;: &quot;easement-yard/run@1&quot;,
+  &quot;controls&quot;: {
+    &quot;name&quot;: &quot;lane&quot;,
+    &quot;length&quot;: 2,
+    &quot;peak&quot;: 0.19,
+    &quot;end&quot;: &quot;west&quot;
+  },
+  &quot;moves&quot;: [
+    &quot;station&quot;,
+    &quot;station&quot;
+  ]
+}</pre>
+  <p class="muted">随后用首页 Open run 重新打开该文件（浏览器实测状态条 “Run opened.”、station 恢复为 2，见 <a href="handover/run-lane-2x019-west/evidence-reopened-at-station2.png">重开画面</a>），再实际 Move 到 station 3、station 4；到第 4 站后 Move 按钮禁用、不可再动，完工档 moves=4：</p>
+  <pre class="muted" style="background:#f1f0e4;border:1px solid var(--line);border-radius:8px;padding:10px;overflow:auto">{
+  &quot;schema&quot;: &quot;easement-yard/run@1&quot;,
+  &quot;controls&quot;: {
+    &quot;name&quot;: &quot;lane&quot;,
+    &quot;length&quot;: 2,
+    &quot;peak&quot;: 0.19,
+    &quot;end&quot;: &quot;west&quot;
+  },
+  &quot;moves&quot;: [
+    &quot;station&quot;,
+    &quot;station&quot;,
+    &quot;station&quot;,
+    &quot;station&quot;
+  ]
+}</pre>
+  <h3>完工真走表（下载的 Station CSV，五个实站）</h3>
+  <table class="data"><thead><tr><th>station</th><th>s</th><th>x</th><th>y</th><th>heading</th><th>curvature</th><th>incoming κ′</th><th>outgoing κ′</th></tr></thead><tbody><tr><td>0</td><td>0.00</td><td>0.0000</td><td>0.0000</td><td>0.00000</td><td>0.00000</td><td></td><td>0.09500</td></tr>
+<tr><td>1</td><td>2.00</td><td>1.9928</td><td>0.1263</td><td>0.19000</td><td>0.19000</td><td>0.09500</td><td>-0.09500</td></tr>
+<tr><td>2</td><td>4.00</td><td>3.8903</td><td>0.7482</td><td>0.38000</td><td>0.00000</td><td>-0.09500</td><td>-0.09500</td></tr>
+<tr><td>3</td><td>6.00</td><td>5.7878</td><td>1.3700</td><td>0.19000</td><td>-0.19000</td><td>-0.09500</td><td>0.09500</td></tr>
+<tr><td>4</td><td>8.00</td><td>7.7806</td><td>1.4964</td><td>0.00000</td><td>0.00000</td><td>0.09500</td><td></td></tr></tbody></table>
+  <div class="figrow" style="margin-top:10px">
+    <figure><img class="survey-fig" src="handover/run-lane-2x019-west/lane-2x0.19-west-complete-run.png" alt="Complete run trace">
+      <figcaption>完工实际走迹（绿=已走，橙=车体位姿）。<a href="handover/run-lane-2x019-west/lane-2x0.19-west-complete-run.png">Run PNG</a> · <a href="handover/run-lane-2x019-west/lane-2x0.19-west-complete.csv">CSV</a> · <a href="handover/run-lane-2x019-west/lane-2x0.19-west-complete.run.json">Run JSON</a></figcaption></figure>
+    <figure><img class="survey-fig" src="handover/run-lane-2x019-west/lane-2x0.19-west-complete-screen.png" alt="Complete panel screenshot">
+      <figcaption>完工面板：Station 4 / Arc 8.00 / 位置 7.7806, 1.4964 / heading 0.00000 / curvature 0；Move 按钮已禁用。<a href="handover/run-lane-2x019-west/evidence-station2-partial.png">两段存档画面</a> · <a href="handover/run-lane-2x019-west/evidence-reopened-at-station2.png">重开 station2 画面</a></figcaption></figure>
+  </div>
+  <div class="figrow" style="margin-top:10px">
+    <figure><img class="survey-fig" src="handover/run-lane-2x019-west/evidence-reopened-at-station2.png" alt="Reopened partial run at station 2">
+      <figcaption>两段中途档 Save 后，经 Open run 重开：状态条 “Run opened.”，station 精确恢复为 2，随后才继续第 3、4 站。</figcaption></figure>
+    <figure><img class="survey-fig" src="handover/run-lane-2x019-west/evidence-reopen-completed-after-gear-change.png" alt="Completed run reopened after changing gears">
+      <figcaption>先把控件换档到 lane 4/.05 并 Set out，再 Open run 打开<strong>已完工</strong>的 2/.19 存档：控件回档、station 4、Move 禁用，仍可导出五站 CSV（<a href="handover/run-lane-2x019-west/reopened-complete-stations.csv">reopened-complete-stations.csv</a>）。</figcaption></figure>
+  </div>
+  <div class="callout">完工前留下了可证明的实站：两段中途档（station 2）与重开截图；没有在 station 0/2 提前签成件。换过其它档位后，这张已完成试车单的 Run JSON 仍可用 Open run 打开再看（见 <a href="tools/check_reopen_complete.py">tools/check_reopen_complete.py</a> 的换档后重开核验与截图 evidence-reopen-completed-after-gear-change.png）。</div>
+</section>
+
+<section class="cardblock" id="receiver">
+  <h2>四、接收站独立速度卡核验（同一有向原轨）</h2>
+  <p class="muted">接收站独立交卡；核验引擎 <code>src/receiver.mjs</code> 对这份已正确走完的 lane 2/.19 west 原轨：① 用 v(s)²=v0²+2as 在 [0,8] 核 radicand 最小点（线性，端点取最小）保证速度有定义且严格为正；② 对 f(s)=2vaκ+v³κ′ 在每段做解析驻点 + 2048 网格 + 黄金分割连续找绝对峰；③ 每个接缝两侧分别用左/右段自己的 κ′ 求值；④ ≤ 上限即收（等号可收）。交互页：<a href="receiver.html">receiver.html</a>（可手填/载卡/换空）。</p>
+  <article class="cardblock" style="margin-bottom:14px">
+    <div class="bar" style="justify-content:space-between"><h3 style="margin:0">RX-472-A0（v0=1.5，a=0，上限 0.5）</h3><span class="tag ok">接收</span></div>
+    <p class="muted">整段恒定纵向加速度 a=0；变化上限 .5。 原件：<a href="handover/receiver/RX-472-A0.card.json">卡片 JSON</a> · <a href="handover/receiver/RX-472-A0.report.json">完整核验 JSON</a></p>
+    <div class="callout good"><strong>接收：</strong>卡片 v0=1.5, a=0, 上限=0.5：速度全程有定义且为正（v末=1.5000）；全程最大 |2vaκ+v³κ′|=0.320625，最紧为第1段 s=0.0000（segment-start），西端入口终站侧（第1段起点，s=0，只有本段 κ′）；判定：接收（上限 0.5，含等号可收）</div>
+    <p><strong>实际最紧段/里程/接缝侧/实值：</strong>第 1 段（区间 [0, 2]），s = <strong>0.000000</strong>（segment-start）；西端入口终站侧（第1段起点，s=0，只有本段 κ′）。
+    |f| = <strong>0.320625</strong>（f=0.320625，v=1.500000，κ=0.000000，κ′=0.095000）。</p>
+    <table class="data"><thead><tr><th>段</th><th>里程区间</th><th>κ′</th><th>段内连续峰 |f|</th><th>峰里程 s</th><th>位置</th></tr></thead><tbody>
+  <tr><td>第1段</td><td>[0, 2]</td><td>0.0950</td><td><strong>0.320625</strong></td><td>0.0000</td><td>段首</td></tr>
+<tr><td>第2段</td><td>[2, 4]</td><td>-0.0950</td><td><strong>0.320625</strong></td><td>2.0000</td><td>段首</td></tr>
+<tr><td>第3段</td><td>[4, 6]</td><td>-0.0950</td><td><strong>0.320625</strong></td><td>4.0000</td><td>段首</td></tr>
+<tr><td>第4段</td><td>[6, 8]</td><td>0.0950</td><td><strong>0.320625</strong></td><td>6.0000</td><td>段首</td></tr>
+  </tbody></table>
+    <details><summary>接缝两侧逐项（8 个侧别）</summary><table class="data"><thead><tr><th>接缝 s</th><th>侧</th><th>段</th><th>κ′</th><th>有号 f</th><th>|f|</th></tr></thead><tbody><tr><td>0.00</td><td>右（离开）</td><td>第1段</td><td>0.0950</td><td>0.320625</td><td><strong>0.320625</strong></td></tr>
+<tr><td>2.00</td><td>左（趋近）</td><td>第1段</td><td>0.0950</td><td>0.320625</td><td><strong>0.320625</strong></td></tr>
+<tr><td>2.00</td><td>右（离开）</td><td>第2段</td><td>-0.0950</td><td>-0.320625</td><td><strong>0.320625</strong></td></tr>
+<tr><td>4.00</td><td>左（趋近）</td><td>第2段</td><td>-0.0950</td><td>-0.320625</td><td><strong>0.320625</strong></td></tr>
+<tr><td>4.00</td><td>右（离开）</td><td>第3段</td><td>-0.0950</td><td>-0.320625</td><td><strong>0.320625</strong></td></tr>
+<tr><td>6.00</td><td>左（趋近）</td><td>第3段</td><td>-0.0950</td><td>-0.320625</td><td><strong>0.320625</strong></td></tr>
+<tr><td>6.00</td><td>右（离开）</td><td>第4段</td><td>0.0950</td><td>0.320625</td><td><strong>0.320625</strong></td></tr>
+<tr><td>8.00</td><td>左（趋近）</td><td>第4段</td><td>0.0950</td><td>0.320625</td><td><strong>0.320625</strong></td></tr></tbody></table></details>
+  </article>
+  <article class="cardblock" style="margin-bottom:14px">
+    <div class="bar" style="justify-content:space-between"><h3 style="margin:0">RX-472-AP08（v0=1.5，a=0.08，上限 0.5）</h3><span class="tag no">退件</span></div>
+    <p class="muted">整段恒定纵向加速度 a=+0.08；变化上限 .5。 原件：<a href="handover/receiver/RX-472-AP08.card.json">卡片 JSON</a> · <a href="handover/receiver/RX-472-AP08.report.json">完整核验 JSON</a></p>
+    <div class="callout bad"><strong>退件：</strong>卡片 v0=1.5, a=0.08, 上限=0.5：速度全程有定义且为正（v末=1.8788）；全程最大 |2vaκ+v³κ′|=0.630065，最紧为第4段 s=8.0000（segment-end），东端出轨终站侧（第4段末端，s=8.000，只有本段 κ′=0.095000）；判定：退件（上限 0.5，含等号可收）</div>
+    <p><strong>实际最紧段/里程/接缝侧/实值：</strong>第 4 段（区间 [6, 8]），s = <strong>8.000000</strong>（segment-end）；东端出轨终站侧（第4段末端，s=8.000，只有本段 κ′=0.095000）。
+    |f| = <strong>0.630065</strong>（f=0.630065，v=1.878829，κ=0.000000，κ′=0.095000）。</p>
+    <table class="data"><thead><tr><th>段</th><th>里程区间</th><th>κ′</th><th>段内连续峰 |f|</th><th>峰里程 s</th><th>位置</th></tr></thead><tbody>
+  <tr><td>第1段</td><td>[0, 2]</td><td>0.0950</td><td><strong>0.440137</strong></td><td>2.0000</td><td>段末</td></tr>
+<tr><td>第2段</td><td>[2, 4]</td><td>-0.0950</td><td><strong>0.466735</strong></td><td>4.0000</td><td>段末</td></tr>
+<tr><td>第3段</td><td>[4, 6]</td><td>-0.0950</td><td><strong>0.600829</strong></td><td>6.0000</td><td>段末</td></tr>
+<tr><td>第4段</td><td>[6, 8]</td><td>0.0950</td><td><strong>0.630065</strong></td><td>8.0000</td><td>段末</td></tr>
+  </tbody></table>
+    <details><summary>接缝两侧逐项（8 个侧别）</summary><table class="data"><thead><tr><th>接缝 s</th><th>侧</th><th>段</th><th>κ′</th><th>有号 f</th><th>|f|</th></tr></thead><tbody><tr><td>0.00</td><td>右（离开）</td><td>第1段</td><td>0.0950</td><td>0.320625</td><td><strong>0.320625</strong></td></tr>
+<tr><td>2.00</td><td>左（趋近）</td><td>第1段</td><td>0.0950</td><td>0.440137</td><td><strong>0.440137</strong></td></tr>
+<tr><td>2.00</td><td>右（离开）</td><td>第2段</td><td>-0.0950</td><td>-0.342667</td><td><strong>0.342667</strong></td></tr>
+<tr><td>4.00</td><td>左（趋近）</td><td>第2段</td><td>-0.0950</td><td>-0.466735</td><td><strong>0.466735</strong></td></tr>
+<tr><td>4.00</td><td>右（离开）</td><td>第3段</td><td>-0.0950</td><td>-0.466735</td><td><strong>0.466735</strong></td></tr>
+<tr><td>6.00</td><td>左（趋近）</td><td>第3段</td><td>-0.0950</td><td>-0.600829</td><td><strong>0.600829</strong></td></tr>
+<tr><td>6.00</td><td>右（离开）</td><td>第4段</td><td>0.0950</td><td>0.491897</td><td><strong>0.491897</strong></td></tr>
+<tr><td>8.00</td><td>左（趋近）</td><td>第4段</td><td>0.0950</td><td>0.630065</td><td><strong>0.630065</strong></td></tr></tbody></table></details>
+  </article>
+  <div class="callout bad"><strong>接缝侧要点（a=+.08 卡）：</strong>s=6 接缝为曲率档点 κ=−.19，左邻第 3 段 κ′=−.095 侧 |f|=<strong>0.600829</strong>（超 .5），右邻第 4 段 κ′=+.095 侧 |f|=0.491897（未超）——若只信单侧斜率就会误判。全局最紧在<strong>第 4 段末端 s=8.000000（东端出轨终站侧，κ′=+.095）实值 0.630065</strong>，故该卡退件。</div>
+  <div class="figrow">
+    <figure><img class="survey-fig" src="handover/receiver/receiver-empty-daibu.png" alt="Empty receiver reading shows 待补">
+      <figcaption>换空/初始读数只显示 <strong>待补</strong>，无判定，不沿用前卡。<a href="handover/receiver/empty-reading.json">empty-reading.json</a></figcaption></figure>
+    <figure><img class="survey-fig" src="handover/receiver/receiver-card-ap08-reject.png" alt="Rejected card screenshot">
+      <figcaption>a=+.08 卡页面实时退件（最紧 0.630065 @ s=8）。另见 <a href="handover/receiver/receiver-card-a0-accept.png">a=0 接收截图</a> 与 <a href="handover/receiver/receiver-summary.md">汇总 MD</a>。</figcaption></figure>
+  </div>
+</section>
+
+<section class="cardblock" id="manifest">
+  <h2>五、留下再查的原件与产物清单</h2>
+  <table class="data"><thead><tr><th>文件</th><th>说明</th></tr></thead><tbody><tr><td><a href="handover/survey/survey-west-station1.png">handover/survey/survey-west-station1.png</a></td><td style="text-align:left">西端实走一站导出的 Survey PNG（与东端那张 md5 相同：纸面图一模一样）</td></tr>
+<tr><td><a href="handover/survey/survey-east-station1.png">handover/survey/survey-east-station1.png</a></td><td style="text-align:left">东端实走一站导出的 Survey PNG</td></tr>
+<tr><td><a href="handover/survey/survey-west-station1.csv">handover/survey/survey-west-station1.csv</a></td><td style="text-align:left">西端真走 Station CSV（station 0/1，含 +.18 首站曲率）</td></tr>
+<tr><td><a href="handover/survey/survey-east-station1.csv">handover/survey/survey-east-station1.csv</a></td><td style="text-align:left">东端真走 Station CSV（station 0/1，含 −.08 首站曲率）</td></tr>
+<tr><td><a href="handover/survey/survey-west-station1.run.json">handover/survey/survey-west-station1.run.json</a></td><td style="text-align:left">西端一站 Run 存档</td></tr>
+<tr><td><a href="handover/survey/survey-east-station1.run.json">handover/survey/survey-east-station1.run.json</a></td><td style="text-align:left">东端一站 Run 存档</td></tr>
+<tr><td><a href="handover/verify/handover-verification.md">handover/verify/handover-verification.md</a></td><td style="text-align:left">两件原件 + 两张反例的完整交接核验报告</td></tr>
+<tr><td><a href="handover/verify/verification-report.json">handover/verify/verification-report.json</a></td><td style="text-align:left">核验器结构化结果（站/项/记录值/重算值）</td></tr>
+<tr><td><a href="handover/verify/counterfeit-opposite-entry.csv">handover/verify/counterfeit-opposite-entry.csv</a></td><td style="text-align:left">反例 A：相反方向表（真西走、entry 改标 east）</td></tr>
+<tr><td><a href="handover/verify/counterfeit-heading-tampered.csv">handover/verify/counterfeit-heading-tampered.csv</a></td><td style="text-align:left">反例 B：改过朝向的表（station1 heading 改号）</td></tr>
+<tr><td><a href="handover/route/route-comparison.md">handover/route/route-comparison.md</a></td><td style="text-align:left">21 档真实积分比较 + Pareto + 两个推荐</td></tr>
+<tr><td><a href="handover/route/route-comparison.json">handover/route/route-comparison.json</a></td><td style="text-align:left">路线比较机器可读结果</td></tr>
+<tr><td><a href="handover/route/live-panel-metrics.json">handover/route/live-panel-metrics.json</a></td><td style="text-align:left">浏览器驱动原台面板逐档读数（与积分表互证）</td></tr>
+<tr><td><a href="handover/run-lane-2x019-west/lane-2x0.19-west-at-2-segments.run.json">handover/run-lane-2x019-west/lane-2x0.19-west-at-2-segments.run.json</a></td><td style="text-align:left">两段时另存的中途档（moves=2）</td></tr>
+<tr><td><a href="handover/run-lane-2x019-west/lane-2x0.19-west-complete.run.json">handover/run-lane-2x019-west/lane-2x0.19-west-complete.run.json</a></td><td style="text-align:left">重开后续走第三、四站后的完工档（moves=4）</td></tr>
+<tr><td><a href="handover/run-lane-2x019-west/lane-2x0.19-west-complete.csv">handover/run-lane-2x019-west/lane-2x0.19-west-complete.csv</a></td><td style="text-align:left">选定路线真完成五站 Station CSV</td></tr>
+<tr><td><a href="handover/run-lane-2x019-west/lane-2x0.19-west-complete-run.png">handover/run-lane-2x019-west/lane-2x0.19-west-complete-run.png</a></td><td style="text-align:left">完工实际走迹 Run PNG</td></tr>
+<tr><td><a href="handover/run-lane-2x019-west/lane-2x0.19-west-plate.png">handover/run-lane-2x019-west/lane-2x0.19-west-plate.png</a></td><td style="text-align:left">选定路线 Survey 底板 PNG</td></tr>
+<tr><td><a href="handover/run-lane-2x019-west/evidence-station2-partial.png">handover/run-lane-2x019-west/evidence-station2-partial.png</a></td><td style="text-align:left">两段存档时的原台画面</td></tr>
+<tr><td><a href="handover/run-lane-2x019-west/evidence-reopened-at-station2.png">handover/run-lane-2x019-west/evidence-reopened-at-station2.png</a></td><td style="text-align:left">重开中途档后停在 station 2 的画面</td></tr>
+<tr><td><a href="handover/run-lane-2x019-west/lane-2x0.19-west-complete-screen.png">handover/run-lane-2x019-west/lane-2x0.19-west-complete-screen.png</a></td><td style="text-align:left">完工 station 4（Move 按钮禁用）画面</td></tr>
+<tr><td><a href="handover/receiver/RX-472-A0.card.json">handover/receiver/RX-472-A0.card.json</a></td><td style="text-align:left">接收站实卡一：v0=1.5, a=0, 上限 .5</td></tr>
+<tr><td><a href="handover/receiver/RX-472-A0.report.json">handover/receiver/RX-472-A0.report.json</a></td><td style="text-align:left">实卡一核验报告（接收，峰 .320625）</td></tr>
+<tr><td><a href="handover/receiver/RX-472-AP08.card.json">handover/receiver/RX-472-AP08.card.json</a></td><td style="text-align:left">接收站实卡二：v0=1.5, a=+.08, 上限 .5</td></tr>
+<tr><td><a href="handover/receiver/RX-472-AP08.report.json">handover/receiver/RX-472-AP08.report.json</a></td><td style="text-align:left">实卡二核验报告（退件，最紧 .630065）</td></tr>
+<tr><td><a href="handover/receiver/receiver-summary.md">handover/receiver/receiver-summary.md</a></td><td style="text-align:left">速度卡核验汇总（含接缝两侧表）</td></tr>
+<tr><td><a href="handover/receiver/empty-reading.json">handover/receiver/empty-reading.json</a></td><td style="text-align:left">换空待补读数（无判定）</td></tr>
+<tr><td><a href="handover/receiver/receiver-empty-daibu.png">handover/receiver/receiver-empty-daibu.png</a></td><td style="text-align:left">接收页初始/换空显示“待补”截图</td></tr>
+<tr><td><a href="handover/run-lane-2x019-west/evidence-reopen-completed-after-gear-change.png">handover/run-lane-2x019-west/evidence-reopen-completed-after-gear-change.png</a></td><td style="text-align:left">换档改设后重开已完成试车单仍可查看（station 4）截图</td></tr>
+<tr><td><a href="receiver.html">receiver.html</a></td><td style="text-align:left">交互式接收速度卡页（可交卡、换空、载入 JSON）</td></tr>
+<tr><td><a href="sheet.html">sheet.html</a></td><td style="text-align:left">本换线试车单</td></tr>
+<tr><td><code>src/handover.mjs</code></td><td style="text-align:left">交接表几何方向核验器</td></tr>
+<tr><td><code>src/receiver.mjs</code></td><td style="text-align:left">速度卡 / 连续峰 / 接缝侧核验引擎</td></tr>
+<tr><td><code>tools/drive_app.py</code></td><td style="text-align:left">Playwright 驱动原台实走并下载全部原件、检查接收页的脚本</td></tr>
+<tr><td><code>tools/check_reopen_complete.py</code></td><td style="text-align:left">换档后 Open run 重开已完成试车单的核验脚本</td></tr>
+<tr><td><a href="tools/">tools/</a></td><td style="text-align:left">可复跑的分析与出单脚本：analyze-routes / analyze-receiver / verify-tables / build-sheet</td></tr></tbody></table>
+  <h3>复跑方式</h3>
+  <pre class="muted" style="background:#f1f0e4;border:1px solid var(--line);border-radius:8px;padding:10px;overflow:auto">python3 -m http.server 8000        # 然后打开 http://localhost:8000/ （原工作台）或本页
+npm test                              # 46 项 node:test（含 handover/receiver/route-choice 新规格）
+node tools/analyze-routes.mjs         # 21 档比较 -> handover/route/
+node tools/analyze-receiver.mjs       # 两张速度卡 -> handover/receiver/
+node tools/verify-tables.mjs          # 四件表核验 + 断言 -> handover/verify/
+python3 tools/drive_app.py            # 真实浏览器操作原台、下载全部 PNG/CSV/JSON 并检查 receiver 页
+node tools/build-sheet.mjs            # 由上述 JSON 重建本 sheet.html</pre>
+</section>
+
+<footer><p class="muted">Easement Yard 换线试车单 · 由实际处置结果生成 · 几何真值来自原台仓库 src/ 模块，未改原工作台行为（原 30 项测试保持通过；新增 handover/receiver/route-choice 共 16 项，<code>npm test</code> 合计 46 项全绿）。</p></footer>
+</main>
+</body>
+</html>

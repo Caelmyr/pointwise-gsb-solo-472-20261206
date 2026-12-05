@@ -1,0 +1,16 @@
+{
+  "cardId": "RX-472-A0",
+  "station": "Easement Yard 接收站（独立速度卡·实卡一）",
+  "track": {
+    "name": "lane",
+    "length": 2,
+    "peak": 0.19,
+    "end": "west"
+  },
+  "trackEvidence": "handover/run-lane-2x019-west/lane-2x0.19-west-complete.run.json + lane-2x0.19-west-complete.csv",
+  "v0": 1.5,
+  "a": 0,
+  "limit": 0.5,
+  "issuedFor": "各段长 2、峰曲率 .19 的真完成件（西端入口，四段走完）",
+  "note": "整段恒定纵向加速度 a=0；变化上限 .5。"
+}

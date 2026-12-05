@@ -1,0 +1,841 @@
+{
+  "generatedAt": "2026-12-05T23:50:41.775Z",
+  "gate": {
+    "lowOffset": 1.45,
+    "highOffset": 1.62,
+    "maxHeading": 0.42,
+    "maxSlope": 0.1
+  },
+  "integration": "src/geometry.mjs Gauss-Legendre 4-node x2 per half interval (same as running app)",
+  "axis": {
+    "arc": "四段真弧总长 = 4 × 段长",
+    "steeringChange": "全程 max|dκ/ds| = max|段线性曲率斜率|（原台 Peak curvature rate 读数）"
+  },
+  "all": [
+    {
+      "length": 2,
+      "peak": 0.05,
+      "segments": 4,
+      "arc": 8,
+      "endX": 7.984676261,
+      "offset": 0.399566841,
+      "endHeading": 0,
+      "maxHeading": 0.1,
+      "maxCurvatureRate": 0.025,
+      "slopePerSegment": [
+        0.025,
+        -0.025,
+        -0.025,
+        0.025
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 0.39957 不在 [1.45,1.62]"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 2,
+      "peak": 0.08,
+      "segments": 4,
+      "arc": 8,
+      "endX": 7.960809514,
+      "offset": 0.638226893,
+      "endHeading": 0,
+      "maxHeading": 0.16,
+      "maxCurvatureRate": 0.04,
+      "slopePerSegment": [
+        0.04,
+        -0.04,
+        -0.04,
+        0.04
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 0.63823 不在 [1.45,1.62]"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 2,
+      "peak": 0.09,
+      "segments": 4,
+      "arc": 8,
+      "endX": 7.95042065,
+      "offset": 0.717476091,
+      "endHeading": 0,
+      "maxHeading": 0.18,
+      "maxCurvatureRate": 0.045,
+      "slopePerSegment": [
+        0.045,
+        -0.045,
+        -0.045,
+        0.045
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 0.71748 不在 [1.45,1.62]"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 2,
+      "peak": 0.18,
+      "segments": 4,
+      "arc": 8,
+      "endX": 7.802886032,
+      "offset": 1.419887496,
+      "endHeading": 0,
+      "maxHeading": 0.36,
+      "maxCurvatureRate": 0.09,
+      "slopePerSegment": [
+        0.09,
+        -0.09,
+        -0.09,
+        0.09
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 1.41989 不在 [1.45,1.62]"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 2,
+      "peak": 0.19,
+      "segments": 4,
+      "arc": 8,
+      "endX": 7.780579629,
+      "offset": 1.49635981,
+      "endHeading": 0,
+      "maxHeading": 0.38,
+      "maxCurvatureRate": 0.095,
+      "slopePerSegment": [
+        0.095,
+        -0.095,
+        -0.095,
+        0.095
+      ],
+      "checks": {
+        "offsetOk": true,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": true,
+      "rejectReasons": [],
+      "selectable": true,
+      "dominatedBy": [],
+      "paretoFront": true
+    },
+    {
+      "length": 2,
+      "peak": 0.2,
+      "segments": 4,
+      "arc": 8,
+      "endX": 7.757112437,
+      "offset": 1.572444538,
+      "endHeading": 0,
+      "maxHeading": 0.4,
+      "maxCurvatureRate": 0.1,
+      "slopePerSegment": [
+        0.1,
+        -0.1,
+        -0.1,
+        0.1
+      ],
+      "checks": {
+        "offsetOk": true,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": true,
+      "rejectReasons": [],
+      "selectable": true,
+      "dominatedBy": [
+        "2/0.19"
+      ],
+      "paretoFront": false
+    },
+    {
+      "length": 2,
+      "peak": 0.21,
+      "segments": 4,
+      "arc": 8,
+      "endX": 7.732491489,
+      "offset": 1.648122137,
+      "endHeading": 0,
+      "maxHeading": 0.42,
+      "maxCurvatureRate": 0.105,
+      "slopePerSegment": [
+        0.105,
+        -0.105,
+        -0.105,
+        0.105
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": false
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 1.64812 不在 [1.45,1.62]",
+        "最大曲率变化率 0.10500 > .10"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 3,
+      "peak": 0.05,
+      "segments": 4,
+      "arc": 12,
+      "endX": 11.948322828,
+      "offset": 0.897808234,
+      "endHeading": 0,
+      "maxHeading": 0.15,
+      "maxCurvatureRate": 0.016666667,
+      "slopePerSegment": [
+        0.016666667,
+        -0.016666667,
+        -0.016666667,
+        0.016666667
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 0.89781 不在 [1.45,1.62]"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 3,
+      "peak": 0.08,
+      "segments": 4,
+      "arc": 12,
+      "endX": 11.867996819,
+      "offset": 1.43103519,
+      "endHeading": 0,
+      "maxHeading": 0.24,
+      "maxCurvatureRate": 0.026666667,
+      "slopePerSegment": [
+        0.026666667,
+        -0.026666667,
+        -0.026666667,
+        0.026666667
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 1.43104 不在 [1.45,1.62]"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 3,
+      "peak": 0.09,
+      "segments": 4,
+      "arc": 12,
+      "endX": 11.833093445,
+      "offset": 1.607243503,
+      "endHeading": 0,
+      "maxHeading": 0.27,
+      "maxCurvatureRate": 0.03,
+      "slopePerSegment": [
+        0.03,
+        -0.03,
+        -0.03,
+        0.03
+      ],
+      "checks": {
+        "offsetOk": true,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": true,
+      "rejectReasons": [],
+      "selectable": true,
+      "dominatedBy": [],
+      "paretoFront": true
+    },
+    {
+      "length": 3,
+      "peak": 0.18,
+      "segments": 4,
+      "arc": 12,
+      "endX": 11.341460797,
+      "offset": 3.138841548,
+      "endHeading": 0,
+      "maxHeading": 0.54,
+      "maxCurvatureRate": 0.06,
+      "slopePerSegment": [
+        0.06,
+        -0.06,
+        -0.06,
+        0.06
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": false,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 3.13884 不在 [1.45,1.62]",
+        "全程最大航向 0.54000 > .42"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 3,
+      "peak": 0.19,
+      "segments": 4,
+      "arc": 12,
+      "endX": 11.267788029,
+      "offset": 3.301186992,
+      "endHeading": 0,
+      "maxHeading": 0.57,
+      "maxCurvatureRate": 0.063333333,
+      "slopePerSegment": [
+        0.063333333,
+        -0.063333333,
+        -0.063333333,
+        0.063333333
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": false,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 3.30119 不在 [1.45,1.62]",
+        "全程最大航向 0.57000 > .42"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 3,
+      "peak": 0.2,
+      "segments": 4,
+      "arc": 12,
+      "endX": 11.190469219,
+      "offset": 3.46161778,
+      "endHeading": 0,
+      "maxHeading": 0.6,
+      "maxCurvatureRate": 0.066666667,
+      "slopePerSegment": [
+        0.066666667,
+        -0.066666667,
+        -0.066666667,
+        0.066666667
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": false,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 3.46162 不在 [1.45,1.62]",
+        "全程最大航向 0.60000 > .42"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 3,
+      "peak": 0.21,
+      "segments": 4,
+      "arc": 12,
+      "endX": 11.10955636,
+      "offset": 3.620042761,
+      "endHeading": 0,
+      "maxHeading": 0.63,
+      "maxCurvatureRate": 0.07,
+      "slopePerSegment": [
+        0.07,
+        -0.07,
+        -0.07,
+        0.07
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": false,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 3.62004 不在 [1.45,1.62]",
+        "全程最大航向 0.63000 > .42"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 4,
+      "peak": 0.05,
+      "segments": 4,
+      "arc": 16,
+      "endX": 15.87764008,
+      "offset": 1.593077811,
+      "endHeading": 0,
+      "maxHeading": 0.2,
+      "maxCurvatureRate": 0.0125,
+      "slopePerSegment": [
+        0.0125,
+        -0.0125,
+        -0.0125,
+        0.0125
+      ],
+      "checks": {
+        "offsetOk": true,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": true,
+      "rejectReasons": [],
+      "selectable": true,
+      "dominatedBy": [],
+      "paretoFront": true
+    },
+    {
+      "length": 4,
+      "peak": 0.08,
+      "segments": 4,
+      "arc": 16,
+      "endX": 15.687980132,
+      "offset": 2.531717774,
+      "endHeading": 0,
+      "maxHeading": 0.32,
+      "maxCurvatureRate": 0.02,
+      "slopePerSegment": [
+        0.02,
+        -0.02,
+        -0.02,
+        0.02
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 2.53172 不在 [1.45,1.62]"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 4,
+      "peak": 0.09,
+      "segments": 4,
+      "arc": 16,
+      "endX": 15.605772064,
+      "offset": 2.839774993,
+      "endHeading": 0,
+      "maxHeading": 0.36,
+      "maxCurvatureRate": 0.0225,
+      "slopePerSegment": [
+        0.0225,
+        -0.0225,
+        -0.0225,
+        0.0225
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 2.83977 不在 [1.45,1.62]"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 4,
+      "peak": 0.18,
+      "segments": 4,
+      "arc": 16,
+      "endX": 14.461078662,
+      "offset": 5.443191246,
+      "endHeading": 0,
+      "maxHeading": 0.72,
+      "maxCurvatureRate": 0.045,
+      "slopePerSegment": [
+        0.045,
+        -0.045,
+        -0.045,
+        0.045
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": false,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 5.44319 不在 [1.45,1.62]",
+        "全程最大航向 0.72000 > .42"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 4,
+      "peak": 0.19,
+      "segments": 4,
+      "arc": 16,
+      "endX": 14.291702232,
+      "offset": 5.708287683,
+      "endHeading": 0,
+      "maxHeading": 0.76,
+      "maxCurvatureRate": 0.0475,
+      "slopePerSegment": [
+        0.0475,
+        -0.0475,
+        -0.0475,
+        0.0475
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": false,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 5.70829 不在 [1.45,1.62]",
+        "全程最大航向 0.76000 > .42"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 4,
+      "peak": 0.2,
+      "segments": 4,
+      "arc": 16,
+      "endX": 14.114557332,
+      "offset": 5.967539125,
+      "endHeading": 0,
+      "maxHeading": 0.8,
+      "maxCurvatureRate": 0.05,
+      "slopePerSegment": [
+        0.05,
+        -0.05,
+        -0.05,
+        0.05
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": false,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 5.96754 不在 [1.45,1.62]",
+        "全程最大航向 0.80000 > .42"
+      ],
+      "selectable": false
+    },
+    {
+      "length": 4,
+      "peak": 0.21,
+      "segments": 4,
+      "arc": 16,
+      "endX": 13.929854856,
+      "offset": 6.220690753,
+      "endHeading": 0,
+      "maxHeading": 0.84,
+      "maxCurvatureRate": 0.0525,
+      "slopePerSegment": [
+        0.0525,
+        -0.0525,
+        -0.0525,
+        0.0525
+      ],
+      "checks": {
+        "offsetOk": false,
+        "headingReturnOk": true,
+        "headingLimitOk": false,
+        "rateOk": true
+      },
+      "feasible": false,
+      "rejectReasons": [
+        "出口横移 6.22069 不在 [1.45,1.62]",
+        "全程最大航向 0.84000 > .42"
+      ],
+      "selectable": false
+    }
+  ],
+  "feasible": [
+    {
+      "length": 2,
+      "peak": 0.19,
+      "segments": 4,
+      "arc": 8,
+      "endX": 7.780579629,
+      "offset": 1.49635981,
+      "endHeading": 0,
+      "maxHeading": 0.38,
+      "maxCurvatureRate": 0.095,
+      "slopePerSegment": [
+        0.095,
+        -0.095,
+        -0.095,
+        0.095
+      ],
+      "checks": {
+        "offsetOk": true,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": true,
+      "rejectReasons": [],
+      "selectable": true,
+      "dominatedBy": [],
+      "paretoFront": true
+    },
+    {
+      "length": 2,
+      "peak": 0.2,
+      "segments": 4,
+      "arc": 8,
+      "endX": 7.757112437,
+      "offset": 1.572444538,
+      "endHeading": 0,
+      "maxHeading": 0.4,
+      "maxCurvatureRate": 0.1,
+      "slopePerSegment": [
+        0.1,
+        -0.1,
+        -0.1,
+        0.1
+      ],
+      "checks": {
+        "offsetOk": true,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": true,
+      "rejectReasons": [],
+      "selectable": true,
+      "dominatedBy": [
+        "2/0.19"
+      ],
+      "paretoFront": false
+    },
+    {
+      "length": 3,
+      "peak": 0.09,
+      "segments": 4,
+      "arc": 12,
+      "endX": 11.833093445,
+      "offset": 1.607243503,
+      "endHeading": 0,
+      "maxHeading": 0.27,
+      "maxCurvatureRate": 0.03,
+      "slopePerSegment": [
+        0.03,
+        -0.03,
+        -0.03,
+        0.03
+      ],
+      "checks": {
+        "offsetOk": true,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": true,
+      "rejectReasons": [],
+      "selectable": true,
+      "dominatedBy": [],
+      "paretoFront": true
+    },
+    {
+      "length": 4,
+      "peak": 0.05,
+      "segments": 4,
+      "arc": 16,
+      "endX": 15.87764008,
+      "offset": 1.593077811,
+      "endHeading": 0,
+      "maxHeading": 0.2,
+      "maxCurvatureRate": 0.0125,
+      "slopePerSegment": [
+        0.0125,
+        -0.0125,
+        -0.0125,
+        0.0125
+      ],
+      "checks": {
+        "offsetOk": true,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": true,
+      "rejectReasons": [],
+      "selectable": true,
+      "dominatedBy": [],
+      "paretoFront": true
+    }
+  ],
+  "paretoFront": [
+    {
+      "length": 2,
+      "peak": 0.19,
+      "segments": 4,
+      "arc": 8,
+      "endX": 7.780579629,
+      "offset": 1.49635981,
+      "endHeading": 0,
+      "maxHeading": 0.38,
+      "maxCurvatureRate": 0.095,
+      "slopePerSegment": [
+        0.095,
+        -0.095,
+        -0.095,
+        0.095
+      ],
+      "checks": {
+        "offsetOk": true,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": true,
+      "rejectReasons": [],
+      "selectable": true,
+      "dominatedBy": [],
+      "paretoFront": true
+    },
+    {
+      "length": 3,
+      "peak": 0.09,
+      "segments": 4,
+      "arc": 12,
+      "endX": 11.833093445,
+      "offset": 1.607243503,
+      "endHeading": 0,
+      "maxHeading": 0.27,
+      "maxCurvatureRate": 0.03,
+      "slopePerSegment": [
+        0.03,
+        -0.03,
+        -0.03,
+        0.03
+      ],
+      "checks": {
+        "offsetOk": true,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": true,
+      "rejectReasons": [],
+      "selectable": true,
+      "dominatedBy": [],
+      "paretoFront": true
+    },
+    {
+      "length": 4,
+      "peak": 0.05,
+      "segments": 4,
+      "arc": 16,
+      "endX": 15.87764008,
+      "offset": 1.593077811,
+      "endHeading": 0,
+      "maxHeading": 0.2,
+      "maxCurvatureRate": 0.0125,
+      "slopePerSegment": [
+        0.0125,
+        -0.0125,
+        -0.0125,
+        0.0125
+      ],
+      "checks": {
+        "offsetOk": true,
+        "headingReturnOk": true,
+        "headingLimitOk": true,
+        "rateOk": true
+      },
+      "feasible": true,
+      "rejectReasons": [],
+      "selectable": true,
+      "dominatedBy": [],
+      "paretoFront": true
+    }
+  ],
+  "recommendations": {
+    "leastArc": {
+      "fixture": "2 段长 / 峰曲率 0.19",
+      "length": 2,
+      "peak": 0.19,
+      "arc": 8,
+      "offset": 1.49635981,
+      "maxHeading": 0.38,
+      "maxCurvatureRate": 0.095,
+      "dominatedBy": [],
+      "paretoFront": true
+    },
+    "leastSteering": {
+      "fixture": "4 段长 / 峰曲率 0.05",
+      "length": 4,
+      "peak": 0.05,
+      "arc": 16,
+      "offset": 1.593077811,
+      "maxHeading": 0.2,
+      "maxCurvatureRate": 0.0125,
+      "dominatedBy": [],
+      "paretoFront": true
+    }
+  }
+}

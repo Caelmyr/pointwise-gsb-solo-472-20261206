@@ -1,0 +1,289 @@
+{
+  "schema": "easement-yard/speed-card@1",
+  "card": {
+    "cardId": "RX-472-A0",
+    "station": "Easement Yard 接收站（独立速度卡·实卡一）",
+    "track": {
+      "name": "lane",
+      "length": 2,
+      "peak": 0.19,
+      "end": "west"
+    },
+    "trackEvidence": "handover/run-lane-2x019-west/lane-2x0.19-west-complete.run.json + lane-2x0.19-west-complete.csv",
+    "v0": 1.5,
+    "a": 0,
+    "limit": 0.5,
+    "issuedFor": "各段长 2、峰曲率 .19 的真完成件（西端入口，四段走完）",
+    "note": "整段恒定纵向加速度 a=0；变化上限 .5。"
+  },
+  "track": {
+    "total": 8,
+    "pieceCount": 4,
+    "lengths": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "slopes": [
+      0.095,
+      -0.095,
+      -0.095,
+      0.095
+    ],
+    "knots": [
+      0,
+      0.19,
+      0,
+      -0.19,
+      0
+    ]
+  },
+  "speed": {
+    "total": 8,
+    "sMin": 0,
+    "rMin": 2.25,
+    "rMax": 2.25,
+    "vStart": 1.5,
+    "vEnd": 1.5,
+    "defined": true,
+    "positive": true,
+    "ok": true,
+    "reason": null
+  },
+  "segments": [
+    {
+      "segment": 1,
+      "startS": 0,
+      "endS": 2,
+      "length": 2,
+      "curvatureStart": 0,
+      "curvatureEnd": 0.19,
+      "curvatureRate": 0.095,
+      "peak": {
+        "s": 0,
+        "u": 0,
+        "v": 1.5,
+        "kappa": 0,
+        "kappaPrime": 0.095,
+        "f": 0.320625,
+        "abs": 0.320625,
+        "location": "segment-start"
+      },
+      "candidateCount": 6145
+    },
+    {
+      "segment": 2,
+      "startS": 2,
+      "endS": 4,
+      "length": 2,
+      "curvatureStart": 0.19,
+      "curvatureEnd": 0,
+      "curvatureRate": -0.095,
+      "peak": {
+        "s": 2,
+        "u": 0,
+        "v": 1.5,
+        "kappa": 0.19,
+        "kappaPrime": -0.095,
+        "f": -0.320625,
+        "abs": 0.320625,
+        "location": "segment-start"
+      },
+      "candidateCount": 6145
+    },
+    {
+      "segment": 3,
+      "startS": 4,
+      "endS": 6,
+      "length": 2,
+      "curvatureStart": 0,
+      "curvatureEnd": -0.19,
+      "curvatureRate": -0.095,
+      "peak": {
+        "s": 4,
+        "u": 0,
+        "v": 1.5,
+        "kappa": 0,
+        "kappaPrime": -0.095,
+        "f": -0.320625,
+        "abs": 0.320625,
+        "location": "segment-start"
+      },
+      "candidateCount": 6145
+    },
+    {
+      "segment": 4,
+      "startS": 6,
+      "endS": 8,
+      "length": 2,
+      "curvatureStart": -0.19,
+      "curvatureEnd": 0,
+      "curvatureRate": 0.095,
+      "peak": {
+        "s": 6,
+        "u": 0,
+        "v": 1.5,
+        "kappa": -0.19,
+        "kappaPrime": 0.095,
+        "f": 0.320625,
+        "abs": 0.320625,
+        "location": "segment-start"
+      },
+      "candidateCount": 6145
+    }
+  ],
+  "seams": [
+    {
+      "joint": 0,
+      "s": 0,
+      "side": "right",
+      "segment": 1,
+      "sideLabel": "第1段起始（接缝右侧，离开里程 0.000）",
+      "curvatureRate": 0.095,
+      "u": 0,
+      "v": 1.5,
+      "kappa": 0,
+      "kappaPrime": 0.095,
+      "f": 0.320625,
+      "abs": 0.320625
+    },
+    {
+      "joint": 1,
+      "s": 2,
+      "side": "left",
+      "segment": 1,
+      "sideLabel": "第1段末端（接缝左侧，趋近里程 2.000）",
+      "curvatureRate": 0.095,
+      "u": 2,
+      "v": 1.5,
+      "kappa": 0.19,
+      "kappaPrime": 0.095,
+      "f": 0.320625,
+      "abs": 0.320625
+    },
+    {
+      "joint": 1,
+      "s": 2,
+      "side": "right",
+      "segment": 2,
+      "sideLabel": "第2段起始（接缝右侧，离开里程 2.000）",
+      "curvatureRate": -0.095,
+      "u": 0,
+      "v": 1.5,
+      "kappa": 0.19,
+      "kappaPrime": -0.095,
+      "f": -0.320625,
+      "abs": 0.320625
+    },
+    {
+      "joint": 2,
+      "s": 4,
+      "side": "left",
+      "segment": 2,
+      "sideLabel": "第2段末端（接缝左侧，趋近里程 4.000）",
+      "curvatureRate": -0.095,
+      "u": 2,
+      "v": 1.5,
+      "kappa": 0,
+      "kappaPrime": -0.095,
+      "f": -0.320625,
+      "abs": 0.320625
+    },
+    {
+      "joint": 2,
+      "s": 4,
+      "side": "right",
+      "segment": 3,
+      "sideLabel": "第3段起始（接缝右侧，离开里程 4.000）",
+      "curvatureRate": -0.095,
+      "u": 0,
+      "v": 1.5,
+      "kappa": 0,
+      "kappaPrime": -0.095,
+      "f": -0.320625,
+      "abs": 0.320625
+    },
+    {
+      "joint": 3,
+      "s": 6,
+      "side": "left",
+      "segment": 3,
+      "sideLabel": "第3段末端（接缝左侧，趋近里程 6.000）",
+      "curvatureRate": -0.095,
+      "u": 2,
+      "v": 1.5,
+      "kappa": -0.19,
+      "kappaPrime": -0.095,
+      "f": -0.320625,
+      "abs": 0.320625
+    },
+    {
+      "joint": 3,
+      "s": 6,
+      "side": "right",
+      "segment": 4,
+      "sideLabel": "第4段起始（接缝右侧，离开里程 6.000）",
+      "curvatureRate": 0.095,
+      "u": 0,
+      "v": 1.5,
+      "kappa": -0.19,
+      "kappaPrime": 0.095,
+      "f": 0.320625,
+      "abs": 0.320625
+    },
+    {
+      "joint": 4,
+      "s": 8,
+      "side": "left",
+      "segment": 4,
+      "sideLabel": "第4段末端（接缝左侧，趋近里程 8.000）",
+      "curvatureRate": 0.095,
+      "u": 2,
+      "v": 1.5,
+      "kappa": 0,
+      "kappaPrime": 0.095,
+      "f": 0.320625,
+      "abs": 0.320625
+    }
+  ],
+  "tightest": {
+    "s": 0,
+    "u": 0,
+    "v": 1.5,
+    "kappa": 0,
+    "kappaPrime": 0.095,
+    "f": 0.320625,
+    "abs": 0.320625,
+    "location": "segment-start",
+    "segment": 1,
+    "range": [
+      0,
+      2
+    ],
+    "seamSide": "西端入口终站侧（第1段起点，s=0，只有本段 κ′）"
+  },
+  "seamMax": {
+    "joint": 0,
+    "s": 0,
+    "side": "right",
+    "segment": 1,
+    "sideLabel": "第1段起始（接缝右侧，离开里程 0.000）",
+    "curvatureRate": 0.095,
+    "u": 0,
+    "v": 1.5,
+    "kappa": 0,
+    "kappaPrime": 0.095,
+    "f": 0.320625,
+    "abs": 0.320625
+  },
+  "maxAbs": 0.320625,
+  "limit": 0.5,
+  "withinLimit": true,
+  "accepted": true,
+  "verdict": "accept",
+  "verdictText": "接收",
+  "violations": [],
+  "summary": "卡片 v0=1.5, a=0, 上限=0.5：速度全程有定义且为正（v末=1.5000）；全程最大 |2vaκ+v³κ′|=0.320625，最紧为第1段 s=0.0000（segment-start），西端入口终站侧（第1段起点，s=0，只有本段 κ′）；判定：接收（上限 0.5，含等号可收）",
+  "sourceCard": "RX-472-A0"
+}

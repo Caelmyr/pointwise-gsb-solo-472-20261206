@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>接收站速度卡 · Easement Yard</title><link rel="stylesheet" href="style.css">
+<script type="module" src="src/receiver-page.mjs"></script>
+</head>
+<body>
+<main>
+<header>
+  <h1>接收站速度卡</h1>
+  <nav class="navlinks" aria-label="Handover pages">
+    <a href="index.html">原工作台</a>
+    <a href="sheet.html">换线试车单</a>
+    <a href="receiver.html" aria-current="page">接收速度卡</a>
+  </nav>
+</header>
+
+<section class="cardblock" aria-labelledby="track-title">
+  <h2 id="track-title">同一有向原轨（已正确走完的真完成件）</h2>
+  <p class="muted">换线选定路线：<strong>车道变更 · 西端入口 · 各段长 2 · 峰曲率 .19</strong>，四段沿真弧走完，曲率标 [0, .19, 0, −.19, 0]，真弧总长 <strong>8.000</strong>。本页核验直接调用原台同一套积分模块 <code>src/geometry.mjs</code> 与 <code>src/receiver.mjs</code>。</p>
+  <div class="artifact-list">
+    证据原件：<a href="handover/run-lane-2x019-west/lane-2x0.19-west-complete.csv">实走 CSV（5 个实站）</a> ·
+    <a href="handover/run-lane-2x019-west/lane-2x0.19-west-complete.run.json">完工 Run 存档</a> ·
+    <a href="handover/run-lane-2x019-west/lane-2x0.19-west-at-2-segments.run.json">两段时另存的中途档</a> ·
+    <a href="handover/receiver/receiver-summary.md">速度卡核验汇总</a>
+  </div>
+</section>
+
+<section class="cardblock" aria-labelledby="card-title">
+  <h2 id="card-title">接收站独立交卡</h2>
+  <p class="muted">接收站独立填写实际入场速度 v0、整段恒定纵向加速度 a、工位横向变化上限。速度按 <code>v(s)² = v0² + 2as</code> 全程核定义与正速；接收头信号 <code>f(s)=2vaκ + v³κ′</code> 在每段连续找绝对峰，接缝两边各查自己的曲率变化率；峰达到上限仍可收（≤）。</p>
+  <form id="card-form" class="formgrid" novalidate>
+    <label>入场速度 v0
+      <input id="v0" type="number" step="any" value="1.5" required>
+    </label>
+    <label>恒定纵向加速度 a
+      <input id="a" type="number" step="any" value="0" required>
+    </label>
+    <label>横向变化上限
+      <input id="limit" type="number" step="any" value="0.5" required>
+    </label>
+    <div class="btnrow" style="grid-column:1/-1">
+      <button class="primary" type="submit">提交并核验这张卡</button>
+      <button id="clear-card" type="button">换空读数（显示待补）</button>
+      <label class="file">载入速度卡 JSON<input id="card-file" type="file" accept="application/json,.json"></label>
+    </div>
+  </form>
+  <p id="form-error" class="callout bad" hidden></p>
+</section>
+
+<section class="cardblock" aria-live="polite" aria-labelledby="reading-title">
+  <h2 id="reading-title">接收读数</h2>
+  <div id="reading"></div>
+</section>
+
+<section class="cardblock" aria-labelledby="ledger-title">
+  <h2 id="ledger-title">本批两张实卡（页面内用同一模块实时复算）</h2>
+  <div id="ledger" class="sheet-grid"></div>
+  <p class="muted" style="margin-top:10px">卡片原件：
+    <a href="handover/receiver/RX-472-A0.card.json">RX-472-A0 卡（a=0）</a> ·
+    <a href="handover/receiver/RX-472-A0.report.json">核验报告</a> ·
+    <a href="handover/receiver/RX-472-AP08.card.json">RX-472-AP08 卡（a=+.08）</a> ·
+    <a href="handover/receiver/RX-472-AP08.report.json">核验报告</a> ·
+    <a href="handover/receiver/empty-reading.json">换空待补读数</a>
+  </p>
+</section>
+
+<footer class="cardblock" style="background:transparent;border:none;padding-bottom:0">
+  <p class="muted">原工作台首页：<a href="index.html">index.html</a>（运行 <code>python3 -m http.server 8000</code> 后打开）。换线试车单总册：<a href="sheet.html">sheet.html</a>。</p>
+</footer>
+</main>
+</body>
+</html>

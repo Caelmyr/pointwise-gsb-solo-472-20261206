@@ -1,0 +1,1423 @@
+{
+  "generatedAt": "2026-12-05T23:50:41.969Z",
+  "results": [
+    {
+      "id": "ORIG-WEST",
+      "title": "原件一：Survey 西端实走一站（app 下载）",
+      "source": "survey/survey-west-station1.csv",
+      "result": {
+        "verdict": "verified-partial",
+        "verdictText": "方向核验通过·行程未完",
+        "declared": {
+          "track": "survey",
+          "entries": [
+            "west"
+          ],
+          "entry": "west"
+        },
+        "inferred": {
+          "track": "survey",
+          "length": 2,
+          "peak": 0.19,
+          "end": "west",
+          "matchedRows": 2
+        },
+        "completeness": {
+          "pieces": 4,
+          "stationsReached": 1,
+          "movesMade": 1,
+          "complete": false,
+          "state": "first-real-station-only",
+          "label": "只到第 1 个实站（共 4 段，未完；已走 1/4 段）"
+        },
+        "rowCount": 2,
+        "header": [
+          "track",
+          "entry",
+          "station",
+          "s",
+          "x",
+          "y",
+          "heading",
+          "curvature",
+          "incoming_slope",
+          "outgoing_slope"
+        ],
+        "rows": [
+          {
+            "track": "survey",
+            "entry": "west",
+            "station": 0,
+            "s": 0,
+            "x": 0,
+            "y": 0,
+            "heading": 0,
+            "curvature": 0,
+            "incoming_slope": "",
+            "outgoing_slope": 0.09,
+            "__line": 2
+          },
+          {
+            "track": "survey",
+            "entry": "west",
+            "station": 1,
+            "s": 2,
+            "x": 1.993529713,
+            "y": 0.119722572,
+            "heading": 0.18,
+            "curvature": 0.18,
+            "incoming_slope": 0.09,
+            "outgoing_slope": -0.065,
+            "__line": 3
+          }
+        ],
+        "matches": [
+          {
+            "end": "west",
+            "controls": {
+              "name": "survey",
+              "length": 2,
+              "peak": 0.19,
+              "end": "west"
+            },
+            "badCount": 0
+          }
+        ],
+        "claimedCheck": [
+          {
+            "station": 0,
+            "s": 0,
+            "items": [
+              {
+                "station": 0,
+                "field": "x",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "y",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "heading",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "curvature",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "incoming_slope",
+                "recorded": null,
+                "expected": null,
+                "diff": 0,
+                "pass": true,
+                "note": "两端无该侧斜率（终站侧留空）"
+              },
+              {
+                "station": 0,
+                "field": "outgoing_slope",
+                "recorded": 0.09,
+                "expected": 0.09,
+                "diff": 0,
+                "pass": true
+              }
+            ],
+            "mismatches": []
+          },
+          {
+            "station": 1,
+            "s": 2,
+            "items": [
+              {
+                "station": 1,
+                "field": "x",
+                "recorded": 1.993529713,
+                "expected": 1.9935297127356455,
+                "diff": 2.6435453825968125e-10,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "y",
+                "recorded": 0.119722572,
+                "expected": 0.11972257185056209,
+                "diff": 1.4943790649368793e-10,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "heading",
+                "recorded": 0.18,
+                "expected": 0.18,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "curvature",
+                "recorded": 0.18,
+                "expected": 0.18,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "incoming_slope",
+                "recorded": 0.09,
+                "expected": 0.09,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "outgoing_slope",
+                "recorded": -0.065,
+                "expected": -0.065,
+                "diff": 0,
+                "pass": true
+              }
+            ],
+            "mismatches": []
+          }
+        ],
+        "mismatches": [],
+        "reportLines": [
+          "交接核验结论：方向核验通过·行程未完",
+          "表内声明：track=survey entry=west",
+          "几何实推方向：west",
+          "未完状态：只到第 1 个实站（共 4 段，未完；已走 1/4 段）",
+          "实站行数：2（含 station 0  set-out 位；第一个移动实站为 station 1）",
+          "各实站 x/y/heading/curvature 与原台真实积分一致（容差 2e-6）。"
+        ]
+      }
+    },
+    {
+      "id": "ORIG-EAST",
+      "title": "原件二：Survey 东端实走一站（app 下载）",
+      "source": "survey/survey-east-station1.csv",
+      "result": {
+        "verdict": "verified-partial",
+        "verdictText": "方向核验通过·行程未完",
+        "declared": {
+          "track": "survey",
+          "entries": [
+            "east"
+          ],
+          "entry": "east"
+        },
+        "inferred": {
+          "track": "survey",
+          "length": 2,
+          "peak": 0.19,
+          "end": "east",
+          "matchedRows": 2
+        },
+        "completeness": {
+          "pieces": 4,
+          "stationsReached": 1,
+          "movesMade": 1,
+          "complete": false,
+          "state": "first-real-station-only",
+          "label": "只到第 1 个实站（共 4 段，未完；已走 1/4 段）"
+        },
+        "rowCount": 2,
+        "header": [
+          "track",
+          "entry",
+          "station",
+          "s",
+          "x",
+          "y",
+          "heading",
+          "curvature",
+          "incoming_slope",
+          "outgoing_slope"
+        ],
+        "rows": [
+          {
+            "track": "survey",
+            "entry": "east",
+            "station": 0,
+            "s": 0,
+            "x": 7.329367752,
+            "y": 2.764229362,
+            "heading": -2.521592654,
+            "curvature": 0,
+            "incoming_slope": "",
+            "outgoing_slope": -0.04,
+            "__line": 2
+          },
+          {
+            "track": "survey",
+            "entry": "east",
+            "station": 1,
+            "s": 2,
+            "x": 5.671677916,
+            "y": 1.646289558,
+            "heading": -2.601592654,
+            "curvature": -0.08,
+            "incoming_slope": -0.04,
+            "outgoing_slope": 0.015,
+            "__line": 3
+          }
+        ],
+        "matches": [
+          {
+            "end": "east",
+            "controls": {
+              "name": "survey",
+              "length": 2,
+              "peak": 0.19,
+              "end": "east"
+            },
+            "badCount": 0
+          }
+        ],
+        "claimedCheck": [
+          {
+            "station": 0,
+            "s": 0,
+            "items": [
+              {
+                "station": 0,
+                "field": "x",
+                "recorded": 7.329367752,
+                "expected": 7.329367751947473,
+                "diff": 5.2526871741065406e-11,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "y",
+                "recorded": 2.764229362,
+                "expected": 2.764229362148907,
+                "diff": -1.4890710886561465e-10,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "heading",
+                "recorded": -2.521592654,
+                "expected": -2.521592653589793,
+                "diff": -4.1020697949534224e-10,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "curvature",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "incoming_slope",
+                "recorded": null,
+                "expected": null,
+                "diff": 0,
+                "pass": true,
+                "note": "两端无该侧斜率（终站侧留空）"
+              },
+              {
+                "station": 0,
+                "field": "outgoing_slope",
+                "recorded": -0.04,
+                "expected": -0.04,
+                "diff": 0,
+                "pass": true
+              }
+            ],
+            "mismatches": []
+          },
+          {
+            "station": 1,
+            "s": 2,
+            "items": [
+              {
+                "station": 1,
+                "field": "x",
+                "recorded": 5.671677916,
+                "expected": 5.671677915832405,
+                "diff": 1.6759482690531513e-10,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "y",
+                "recorded": 1.646289558,
+                "expected": 1.646289557679801,
+                "diff": 3.2019920048753647e-10,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "heading",
+                "recorded": -2.601592654,
+                "expected": -2.601592653589793,
+                "diff": -4.1020697949534224e-10,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "curvature",
+                "recorded": -0.08,
+                "expected": -0.08,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "incoming_slope",
+                "recorded": -0.04,
+                "expected": -0.04,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "outgoing_slope",
+                "recorded": 0.015,
+                "expected": 0.015,
+                "diff": 0,
+                "pass": true
+              }
+            ],
+            "mismatches": []
+          }
+        ],
+        "mismatches": [],
+        "reportLines": [
+          "交接核验结论：方向核验通过·行程未完",
+          "表内声明：track=survey entry=east",
+          "几何实推方向：east",
+          "未完状态：只到第 1 个实站（共 4 段，未完；已走 1/4 段）",
+          "实站行数：2（含 station 0  set-out 位；第一个移动实站为 station 1）",
+          "各实站 x/y/heading/curvature 与原台真实积分一致（容差 2e-6）。"
+        ]
+      }
+    },
+    {
+      "id": "BAD-OPPOSITE",
+      "title": "反例 A：相反方向表（真西走数据，entry 改标 east）",
+      "source": "verify/counterfeit-opposite-entry.csv",
+      "result": {
+        "verdict": "rejected",
+        "verdictText": "退件",
+        "declared": {
+          "track": "survey",
+          "entries": [
+            "east"
+          ],
+          "entry": "east"
+        },
+        "inferred": {
+          "track": "survey",
+          "length": 2,
+          "peak": 0.19,
+          "end": "west",
+          "matchedRows": 2
+        },
+        "completeness": {
+          "pieces": 4,
+          "stationsReached": 1,
+          "movesMade": 1,
+          "complete": false,
+          "state": "first-real-station-only",
+          "label": "只到第 1 个实站（共 4 段，未完；已走 1/4 段）"
+        },
+        "rowCount": 2,
+        "header": [
+          "track",
+          "entry",
+          "station",
+          "s",
+          "x",
+          "y",
+          "heading",
+          "curvature",
+          "incoming_slope",
+          "outgoing_slope"
+        ],
+        "rows": [
+          {
+            "track": "survey",
+            "entry": "east",
+            "station": 0,
+            "s": 0,
+            "x": 0,
+            "y": 0,
+            "heading": 0,
+            "curvature": 0,
+            "incoming_slope": "",
+            "outgoing_slope": 0.09,
+            "__line": 2
+          },
+          {
+            "track": "survey",
+            "entry": "east",
+            "station": 1,
+            "s": 2,
+            "x": 1.993529713,
+            "y": 0.119722572,
+            "heading": 0.18,
+            "curvature": 0.18,
+            "incoming_slope": 0.09,
+            "outgoing_slope": -0.065,
+            "__line": 3
+          }
+        ],
+        "matches": [
+          {
+            "end": "west",
+            "controls": {
+              "name": "survey",
+              "length": 2,
+              "peak": 0.19,
+              "end": "west"
+            },
+            "badCount": 0
+          }
+        ],
+        "claimedCheck": [
+          {
+            "station": 0,
+            "s": 0,
+            "items": [
+              {
+                "station": 0,
+                "field": "x",
+                "recorded": 0,
+                "expected": 7.329367751947473,
+                "diff": -7.329367751947473,
+                "pass": false
+              },
+              {
+                "station": 0,
+                "field": "y",
+                "recorded": 0,
+                "expected": 2.764229362148907,
+                "diff": -2.764229362148907,
+                "pass": false
+              },
+              {
+                "station": 0,
+                "field": "heading",
+                "recorded": 0,
+                "expected": -2.521592653589793,
+                "diff": 2.521592653589793,
+                "pass": false
+              },
+              {
+                "station": 0,
+                "field": "curvature",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "incoming_slope",
+                "recorded": null,
+                "expected": null,
+                "diff": 0,
+                "pass": true,
+                "note": "两端无该侧斜率（终站侧留空）"
+              },
+              {
+                "station": 0,
+                "field": "outgoing_slope",
+                "recorded": 0.09,
+                "expected": -0.04,
+                "diff": 0.13,
+                "pass": false
+              }
+            ],
+            "mismatches": [
+              {
+                "station": 0,
+                "field": "x",
+                "recorded": 0,
+                "expected": 7.329367751947473,
+                "diff": -7.329367751947473,
+                "pass": false
+              },
+              {
+                "station": 0,
+                "field": "y",
+                "recorded": 0,
+                "expected": 2.764229362148907,
+                "diff": -2.764229362148907,
+                "pass": false
+              },
+              {
+                "station": 0,
+                "field": "heading",
+                "recorded": 0,
+                "expected": -2.521592653589793,
+                "diff": 2.521592653589793,
+                "pass": false
+              },
+              {
+                "station": 0,
+                "field": "outgoing_slope",
+                "recorded": 0.09,
+                "expected": -0.04,
+                "diff": 0.13,
+                "pass": false
+              }
+            ]
+          },
+          {
+            "station": 1,
+            "s": 2,
+            "items": [
+              {
+                "station": 1,
+                "field": "x",
+                "recorded": 1.993529713,
+                "expected": 5.671677915832405,
+                "diff": -3.6781482028324053,
+                "pass": false
+              },
+              {
+                "station": 1,
+                "field": "y",
+                "recorded": 0.119722572,
+                "expected": 1.646289557679801,
+                "diff": -1.526566985679801,
+                "pass": false
+              },
+              {
+                "station": 1,
+                "field": "heading",
+                "recorded": 0.18,
+                "expected": -2.601592653589793,
+                "diff": 2.7815926535897932,
+                "pass": false
+              },
+              {
+                "station": 1,
+                "field": "curvature",
+                "recorded": 0.18,
+                "expected": -0.08,
+                "diff": 0.26,
+                "pass": false
+              },
+              {
+                "station": 1,
+                "field": "incoming_slope",
+                "recorded": 0.09,
+                "expected": -0.04,
+                "diff": 0.13,
+                "pass": false
+              },
+              {
+                "station": 1,
+                "field": "outgoing_slope",
+                "recorded": -0.065,
+                "expected": 0.015,
+                "diff": -0.08,
+                "pass": false
+              }
+            ],
+            "mismatches": [
+              {
+                "station": 1,
+                "field": "x",
+                "recorded": 1.993529713,
+                "expected": 5.671677915832405,
+                "diff": -3.6781482028324053,
+                "pass": false
+              },
+              {
+                "station": 1,
+                "field": "y",
+                "recorded": 0.119722572,
+                "expected": 1.646289557679801,
+                "diff": -1.526566985679801,
+                "pass": false
+              },
+              {
+                "station": 1,
+                "field": "heading",
+                "recorded": 0.18,
+                "expected": -2.601592653589793,
+                "diff": 2.7815926535897932,
+                "pass": false
+              },
+              {
+                "station": 1,
+                "field": "curvature",
+                "recorded": 0.18,
+                "expected": -0.08,
+                "diff": 0.26,
+                "pass": false
+              },
+              {
+                "station": 1,
+                "field": "incoming_slope",
+                "recorded": 0.09,
+                "expected": -0.04,
+                "diff": 0.13,
+                "pass": false
+              },
+              {
+                "station": 1,
+                "field": "outgoing_slope",
+                "recorded": -0.065,
+                "expected": 0.015,
+                "diff": -0.08,
+                "pass": false
+              }
+            ]
+          }
+        ],
+        "mismatches": [
+          {
+            "station": 1,
+            "field": "curvature",
+            "recorded": 0.18,
+            "expected": -0.08,
+            "diff": 0.26,
+            "pass": false,
+            "kind": "direction-label",
+            "note": "表内 entry=east，但实站几何匹配的是 west 端"
+          },
+          {
+            "station": 1,
+            "field": "heading",
+            "recorded": 0.18,
+            "expected": -2.601592653589793,
+            "diff": 2.7815926535897932,
+            "pass": false,
+            "kind": "direction-label",
+            "note": "表内 entry=east，但实站几何匹配的是 west 端"
+          },
+          {
+            "station": 1,
+            "field": "x",
+            "recorded": 1.993529713,
+            "expected": 5.671677915832405,
+            "diff": -3.6781482028324053,
+            "pass": false,
+            "kind": "direction-label",
+            "note": "表内 entry=east，但实站几何匹配的是 west 端"
+          },
+          {
+            "station": 1,
+            "field": "y",
+            "recorded": 0.119722572,
+            "expected": 1.646289557679801,
+            "diff": -1.526566985679801,
+            "pass": false,
+            "kind": "direction-label",
+            "note": "表内 entry=east，但实站几何匹配的是 west 端"
+          },
+          {
+            "station": 0,
+            "field": "x",
+            "recorded": 0,
+            "expected": 7.329367751947473,
+            "diff": -7.329367751947473,
+            "pass": false
+          },
+          {
+            "station": 0,
+            "field": "y",
+            "recorded": 0,
+            "expected": 2.764229362148907,
+            "diff": -2.764229362148907,
+            "pass": false
+          },
+          {
+            "station": 0,
+            "field": "heading",
+            "recorded": 0,
+            "expected": -2.521592653589793,
+            "diff": 2.521592653589793,
+            "pass": false
+          },
+          {
+            "station": 0,
+            "field": "outgoing_slope",
+            "recorded": 0.09,
+            "expected": -0.04,
+            "diff": 0.13,
+            "pass": false
+          },
+          {
+            "station": 1,
+            "field": "incoming_slope",
+            "recorded": 0.09,
+            "expected": -0.04,
+            "diff": 0.13,
+            "pass": false
+          },
+          {
+            "station": 1,
+            "field": "outgoing_slope",
+            "recorded": -0.065,
+            "expected": 0.015,
+            "diff": -0.08,
+            "pass": false
+          }
+        ],
+        "reportLines": [
+          "交接核验结论：退件",
+          "表内声明：track=survey entry=east",
+          "几何实推方向：west",
+          "未完状态：只到第 1 个实站（共 4 段，未完；已走 1/4 段）",
+          "实站行数：2（含 station 0  set-out 位；第一个移动实站为 station 1）",
+          "不符项（站/项/记录值/原台重算值/差）：",
+          "  - station 1 · curvature: recorded=0.18 expected=-0.08 diff=0.260000000；表内 entry=east，但实站几何匹配的是 west 端",
+          "  - station 1 · heading: recorded=0.18 expected=-2.601592653589793 diff=2.781592654；表内 entry=east，但实站几何匹配的是 west 端",
+          "  - station 1 · x: recorded=1.993529713 expected=5.671677915832405 diff=-3.678148203；表内 entry=east，但实站几何匹配的是 west 端",
+          "  - station 1 · y: recorded=0.119722572 expected=1.646289557679801 diff=-1.526566986；表内 entry=east，但实站几何匹配的是 west 端",
+          "  - station 0 · x: recorded=0 expected=7.329367751947473 diff=-7.329367752",
+          "  - station 0 · y: recorded=0 expected=2.764229362148907 diff=-2.764229362",
+          "  - station 0 · heading: recorded=0 expected=-2.521592653589793 diff=2.521592654",
+          "  - station 0 · outgoing_slope: recorded=0.09 expected=-0.04 diff=0.130000000",
+          "  - station 1 · incoming_slope: recorded=0.09 expected=-0.04 diff=0.130000000",
+          "  - station 1 · outgoing_slope: recorded=-0.065 expected=0.015 diff=-0.080000000"
+        ]
+      }
+    },
+    {
+      "id": "BAD-HEADING",
+      "title": "反例 B：改过朝向的表（station 1 heading 改号）",
+      "source": "verify/counterfeit-heading-tampered.csv",
+      "result": {
+        "verdict": "rejected",
+        "verdictText": "退件",
+        "declared": {
+          "track": "survey",
+          "entries": [
+            "west"
+          ],
+          "entry": "west"
+        },
+        "inferred": null,
+        "completeness": {
+          "pieces": 4,
+          "stationsReached": 1,
+          "movesMade": 1,
+          "complete": false,
+          "state": "first-real-station-only",
+          "label": "只到第 1 个实站（共 4 段，未完；已走 1/4 段）"
+        },
+        "rowCount": 2,
+        "header": [
+          "track",
+          "entry",
+          "station",
+          "s",
+          "x",
+          "y",
+          "heading",
+          "curvature",
+          "incoming_slope",
+          "outgoing_slope"
+        ],
+        "rows": [
+          {
+            "track": "survey",
+            "entry": "west",
+            "station": 0,
+            "s": 0,
+            "x": 0,
+            "y": 0,
+            "heading": 0,
+            "curvature": 0,
+            "incoming_slope": "",
+            "outgoing_slope": 0.09,
+            "__line": 2
+          },
+          {
+            "track": "survey",
+            "entry": "west",
+            "station": 1,
+            "s": 2,
+            "x": 1.993529713,
+            "y": 0.119722572,
+            "heading": -0.18,
+            "curvature": 0.18,
+            "incoming_slope": 0.09,
+            "outgoing_slope": -0.065,
+            "__line": 3
+          }
+        ],
+        "matches": [],
+        "claimedCheck": [
+          {
+            "station": 0,
+            "s": 0,
+            "items": [
+              {
+                "station": 0,
+                "field": "x",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "y",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "heading",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "curvature",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "incoming_slope",
+                "recorded": null,
+                "expected": null,
+                "diff": 0,
+                "pass": true,
+                "note": "两端无该侧斜率（终站侧留空）"
+              },
+              {
+                "station": 0,
+                "field": "outgoing_slope",
+                "recorded": 0.09,
+                "expected": 0.09,
+                "diff": 0,
+                "pass": true
+              }
+            ],
+            "mismatches": []
+          },
+          {
+            "station": 1,
+            "s": 2,
+            "items": [
+              {
+                "station": 1,
+                "field": "x",
+                "recorded": 1.993529713,
+                "expected": 1.9935297127356455,
+                "diff": 2.6435453825968125e-10,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "y",
+                "recorded": 0.119722572,
+                "expected": 0.11972257185056209,
+                "diff": 1.4943790649368793e-10,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "heading",
+                "recorded": -0.18,
+                "expected": 0.18,
+                "diff": -0.36,
+                "pass": false
+              },
+              {
+                "station": 1,
+                "field": "curvature",
+                "recorded": 0.18,
+                "expected": 0.18,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "incoming_slope",
+                "recorded": 0.09,
+                "expected": 0.09,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "outgoing_slope",
+                "recorded": -0.065,
+                "expected": -0.065,
+                "diff": 0,
+                "pass": true
+              }
+            ],
+            "mismatches": [
+              {
+                "station": 1,
+                "field": "heading",
+                "recorded": -0.18,
+                "expected": 0.18,
+                "diff": -0.36,
+                "pass": false
+              }
+            ]
+          }
+        ],
+        "mismatches": [
+          {
+            "station": 1,
+            "field": "heading",
+            "recorded": -0.18,
+            "expected": 0.18,
+            "diff": -0.36,
+            "pass": false
+          }
+        ],
+        "reportLines": [
+          "交接核验结论：退件",
+          "表内声明：track=survey entry=west",
+          "几何实推方向：无法匹配任何原台配置",
+          "未完状态：只到第 1 个实站（共 4 段，未完；已走 1/4 段）",
+          "实站行数：2（含 station 0  set-out 位；第一个移动实站为 station 1）",
+          "不符项（站/项/记录值/原台重算值/差）：",
+          "  - station 1 · heading: recorded=-0.18 expected=0.18 diff=-0.360000000"
+        ]
+      }
+    },
+    {
+      "id": "ORIG-LANE-COMPLETE",
+      "title": "原件三：选定路线 lane 2/.19 西端真完成四段（app 下载 CSV）",
+      "source": "run-lane-2x019-west/lane-2x0.19-west-complete.csv",
+      "result": {
+        "verdict": "verified-complete",
+        "verdictText": "核验通过·全程完成",
+        "declared": {
+          "track": "lane",
+          "entries": [
+            "west"
+          ],
+          "entry": "west"
+        },
+        "inferred": {
+          "track": "lane",
+          "length": 2,
+          "peak": 0.19,
+          "end": "west",
+          "matchedRows": 5
+        },
+        "completeness": {
+          "pieces": 4,
+          "stationsReached": 4,
+          "movesMade": 4,
+          "complete": true,
+          "state": "complete",
+          "label": "已走完 4 段（终站 station 4）"
+        },
+        "rowCount": 5,
+        "header": [
+          "track",
+          "entry",
+          "station",
+          "s",
+          "x",
+          "y",
+          "heading",
+          "curvature",
+          "incoming_slope",
+          "outgoing_slope"
+        ],
+        "rows": [
+          {
+            "track": "lane",
+            "entry": "west",
+            "station": 0,
+            "s": 0,
+            "x": 0,
+            "y": 0,
+            "heading": 0,
+            "curvature": 0,
+            "incoming_slope": "",
+            "outgoing_slope": 0.095,
+            "__line": 2
+          },
+          {
+            "track": "lane",
+            "entry": "west",
+            "station": 1,
+            "s": 2,
+            "x": 1.992792057,
+            "y": 0.126340423,
+            "heading": 0.19,
+            "curvature": 0.19,
+            "incoming_slope": 0.095,
+            "outgoing_slope": -0.095,
+            "__line": 3
+          },
+          {
+            "track": "lane",
+            "entry": "west",
+            "station": 2,
+            "s": 4,
+            "x": 3.890289815,
+            "y": 0.748179905,
+            "heading": 0.38,
+            "curvature": 0,
+            "incoming_slope": -0.095,
+            "outgoing_slope": -0.095,
+            "__line": 4
+          },
+          {
+            "track": "lane",
+            "entry": "west",
+            "station": 3,
+            "s": 6,
+            "x": 5.787787573,
+            "y": 1.370019388,
+            "heading": 0.19,
+            "curvature": -0.19,
+            "incoming_slope": -0.095,
+            "outgoing_slope": 0.095,
+            "__line": 5
+          },
+          {
+            "track": "lane",
+            "entry": "west",
+            "station": 4,
+            "s": 8,
+            "x": 7.780579629,
+            "y": 1.49635981,
+            "heading": 0,
+            "curvature": 0,
+            "incoming_slope": 0.095,
+            "outgoing_slope": "",
+            "__line": 6
+          }
+        ],
+        "matches": [
+          {
+            "end": "west",
+            "controls": {
+              "name": "lane",
+              "length": 2,
+              "peak": 0.19,
+              "end": "west"
+            },
+            "badCount": 0
+          }
+        ],
+        "claimedCheck": [
+          {
+            "station": 0,
+            "s": 0,
+            "items": [
+              {
+                "station": 0,
+                "field": "x",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "y",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "heading",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "curvature",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 0,
+                "field": "incoming_slope",
+                "recorded": null,
+                "expected": null,
+                "diff": 0,
+                "pass": true,
+                "note": "两端无该侧斜率（终站侧留空）"
+              },
+              {
+                "station": 0,
+                "field": "outgoing_slope",
+                "recorded": 0.095,
+                "expected": 0.095,
+                "diff": 0,
+                "pass": true
+              }
+            ],
+            "mismatches": []
+          },
+          {
+            "station": 1,
+            "s": 2,
+            "items": [
+              {
+                "station": 1,
+                "field": "x",
+                "recorded": 1.992792057,
+                "expected": 1.9927920567116748,
+                "diff": 2.883251415397581e-10,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "y",
+                "recorded": 0.126340423,
+                "expected": 0.1263404225491824,
+                "diff": 4.508176054685009e-10,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "heading",
+                "recorded": 0.19,
+                "expected": 0.19,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "curvature",
+                "recorded": 0.19,
+                "expected": 0.19,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "incoming_slope",
+                "recorded": 0.095,
+                "expected": 0.095,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 1,
+                "field": "outgoing_slope",
+                "recorded": -0.095,
+                "expected": -0.095,
+                "diff": 0,
+                "pass": true
+              }
+            ],
+            "mismatches": []
+          },
+          {
+            "station": 2,
+            "s": 4,
+            "items": [
+              {
+                "station": 2,
+                "field": "x",
+                "recorded": 3.890289815,
+                "expected": 3.8902898146753637,
+                "diff": 3.2463631782775337e-10,
+                "pass": true
+              },
+              {
+                "station": 2,
+                "field": "y",
+                "recorded": 0.748179905,
+                "expected": 0.7481799052019212,
+                "diff": -2.0192125749218803e-10,
+                "pass": true
+              },
+              {
+                "station": 2,
+                "field": "heading",
+                "recorded": 0.38,
+                "expected": 0.38,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 2,
+                "field": "curvature",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 2,
+                "field": "incoming_slope",
+                "recorded": -0.095,
+                "expected": -0.095,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 2,
+                "field": "outgoing_slope",
+                "recorded": -0.095,
+                "expected": -0.095,
+                "diff": 0,
+                "pass": true
+              }
+            ],
+            "mismatches": []
+          },
+          {
+            "station": 3,
+            "s": 6,
+            "items": [
+              {
+                "station": 3,
+                "field": "x",
+                "recorded": 5.787787573,
+                "expected": 5.787787572639052,
+                "diff": 3.609477161603536e-10,
+                "pass": true
+              },
+              {
+                "station": 3,
+                "field": "y",
+                "recorded": 1.370019388,
+                "expected": 1.37001938785466,
+                "diff": 1.4533996228749402e-10,
+                "pass": true
+              },
+              {
+                "station": 3,
+                "field": "heading",
+                "recorded": 0.19,
+                "expected": 0.19,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 3,
+                "field": "curvature",
+                "recorded": -0.19,
+                "expected": -0.19,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 3,
+                "field": "incoming_slope",
+                "recorded": -0.095,
+                "expected": -0.095,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 3,
+                "field": "outgoing_slope",
+                "recorded": 0.095,
+                "expected": 0.095,
+                "diff": 0,
+                "pass": true
+              }
+            ],
+            "mismatches": []
+          },
+          {
+            "station": 4,
+            "s": 8,
+            "items": [
+              {
+                "station": 4,
+                "field": "x",
+                "recorded": 7.780579629,
+                "expected": 7.7805796293507274,
+                "diff": -3.5072744708486425e-10,
+                "pass": true
+              },
+              {
+                "station": 4,
+                "field": "y",
+                "recorded": 1.49635981,
+                "expected": 1.4963598104038425,
+                "diff": -4.0384251498437607e-10,
+                "pass": true
+              },
+              {
+                "station": 4,
+                "field": "heading",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 4,
+                "field": "curvature",
+                "recorded": 0,
+                "expected": 0,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 4,
+                "field": "incoming_slope",
+                "recorded": 0.095,
+                "expected": 0.095,
+                "diff": 0,
+                "pass": true
+              },
+              {
+                "station": 4,
+                "field": "outgoing_slope",
+                "recorded": null,
+                "expected": null,
+                "diff": 0,
+                "pass": true,
+                "note": "两端无该侧斜率（终站侧留空）"
+              }
+            ],
+            "mismatches": []
+          }
+        ],
+        "mismatches": [],
+        "reportLines": [
+          "交接核验结论：核验通过·全程完成",
+          "表内声明：track=lane entry=west",
+          "几何实推方向：west",
+          "未完状态：已走完 4 段（终站 station 4）",
+          "实站行数：5（含 station 0  set-out 位；第一个移动实站为 station 1）",
+          "各实站 x/y/heading/curvature 与原台真实积分一致（容差 2e-6）。"
+        ]
+      }
+    }
+  ]
+}
